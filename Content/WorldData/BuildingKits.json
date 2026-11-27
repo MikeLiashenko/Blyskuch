@@ -1,0 +1,1433 @@
+{
+ "styles": [
+  {
+   "name": "CHA",
+   "use": [
+    "office",
+    "hotel",
+    "tower"
+   ],
+   "bottom": [
+    {
+     "level": "1",
+     "walls": [
+      "/Game/Building/CH/A/Kit_Bldg_CHA_L1_A/Mesh/SM_BLDG_CHA_L01_A_Wall_01_N1.SM_BLDG_CHA_L01_A_Wall_01_N1"
+     ],
+     "entrances": [
+      "/Game/Building/CH/A/Kit_Bldg_CHA_L1_A/Mesh/SM_BLDG_CHA_L01_A_Entrance_01_N1.SM_BLDG_CHA_L01_A_Entrance_01_N1"
+     ],
+     "corner": "/Game/Building/CH/A/Kit_Bldg_CHA_L1_A/Mesh/SM_BLDG_CHA_L01_A_CornerEx_01_N1.SM_BLDG_CHA_L01_A_CornerEx_01_N1"
+    },
+    {
+     "level": "2",
+     "walls": [
+      "/Game/Building/CH/A/Kit_Bldg_CHA_L2_A/Mesh/SM_BLDG_CHA_L02_A_Wall_01_N1.SM_BLDG_CHA_L02_A_Wall_01_N1"
+     ],
+     "entrances": [
+      "/Game/Building/CH/A/Kit_Bldg_CHA_L2_A/Mesh/SM_BLDG_CHA_L02_A_Entrance_01_N1.SM_BLDG_CHA_L02_A_Entrance_01_N1"
+     ],
+     "corner": "/Game/Building/CH/A/Kit_Bldg_CHA_L2_A/Mesh/SM_BLDG_CHA_L02_A_CornerEx_01_N1.SM_BLDG_CHA_L02_A_CornerEx_01_N1"
+    },
+    {
+     "level": "3",
+     "walls": [
+      "/Game/Building/CH/A/Kit_Bldg_CHA_L3_A/Mesh/SM_BLDG_CHA_L03_A_Wall_01_N1.SM_BLDG_CHA_L03_A_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/A/Kit_Bldg_CHA_L3_A/Mesh/SM_BLDG_CHA_L03_A_CornerEx_01_N1.SM_BLDG_CHA_L03_A_CornerEx_01_N1"
+    },
+    {
+     "level": "4",
+     "walls": [
+      "/Game/Building/CH/A/Kit_Bldg_CHA_L4_A/Mesh/SM_BLDG_CHA_L04_A_Wall_01_N1.SM_BLDG_CHA_L04_A_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/A/Kit_Bldg_CHA_L4_A/Mesh/SM_BLDG_CHA_L04_A_CornerEx_01_N1.SM_BLDG_CHA_L04_A_CornerEx_01_N1"
+    },
+    {
+     "level": "5",
+     "walls": [
+      "/Game/Building/CH/A/Kit_Bldg_CHA_L5_A/Mesh/SM_BLDG_CHA_L05_A_Wall_01_N1.SM_BLDG_CHA_L05_A_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/A/Kit_Bldg_CHA_L5_A/Mesh/SM_BLDG_CHA_L05_A_CornerEx_01_N1.SM_BLDG_CHA_L05_A_CornerEx_01_N1"
+    }
+   ],
+   "repeat": {
+    "level": "6",
+    "walls": [
+     "/Game/Building/CH/A/Kit_Bldg_CHA_L6_A/Mesh/SM_BLDG_CHA_L06_A_Wall_01_N1.SM_BLDG_CHA_L06_A_Wall_01_N1",
+     "/Game/Building/CH/A/Kit_Bldg_CHA_L6_A/Mesh/SM_BLDG_CHA_L06_A_Wall_02_N1.SM_BLDG_CHA_L06_A_Wall_02_N1"
+    ],
+    "entrances": [],
+    "corner": "/Game/Building/CH/A/Kit_Bldg_CHA_L6_A/Mesh/SM_BLDG_CHA_L06_A_CornerEx_01_N1.SM_BLDG_CHA_L06_A_CornerEx_01_N1"
+   },
+   "top": [
+    {
+     "level": "7",
+     "walls": [
+      "/Game/Building/CH/A/Kit_Bldg_CHA_L7_A/Mesh/SM_BLDG_CHA_L07_A_Wall_01_N1.SM_BLDG_CHA_L07_A_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/A/Kit_Bldg_CHA_L7_A/Mesh/SM_BLDG_CHA_L07_A_CornerEx_01_N1.SM_BLDG_CHA_L07_A_CornerEx_01_N1"
+    },
+    {
+     "level": "8",
+     "walls": [
+      "/Game/Building/CH/A/Kit_Bldg_CHA_L8_A/Mesh/SM_BLDG_CHA_L08_A_Wall_01_N1.SM_BLDG_CHA_L08_A_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/A/Kit_Bldg_CHA_L8_A/Mesh/SM_BLDG_CHA_L08_A_CornerEx_01_N1.SM_BLDG_CHA_L08_A_CornerEx_01_N1"
+    },
+    {
+     "level": "9",
+     "walls": [
+      "/Game/Building/CH/A/Kit_Bldg_CHA_L9_A/Mesh/SM_BLDG_CHA_L09_A_Wall_01_N1.SM_BLDG_CHA_L09_A_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/A/Kit_Bldg_CHA_L9_A/Mesh/SM_BLDG_CHA_L09_A_CornerEx_01_N1.SM_BLDG_CHA_L09_A_CornerEx_01_N1"
+    }
+   ]
+  },
+  {
+   "name": "CHB",
+   "use": [
+    "apartment",
+    "midrise"
+   ],
+   "bottom": [
+    {
+     "level": "1",
+     "walls": [
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L1_A/Mesh/SM_BLDG_CHB_L01_A_Wall_01_N1.SM_BLDG_CHB_L01_A_Wall_01_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L1_A/Mesh/SM_BLDG_CHB_L01_A_Wall_02_N1.SM_BLDG_CHB_L01_A_Wall_02_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L1_A/Mesh/SM_BLDG_CHB_L01_A_Wall_03_N1.SM_BLDG_CHB_L01_A_Wall_03_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L1_A/Mesh/SM_BLDG_CHB_L01_A_Wall_04_N1.SM_BLDG_CHB_L01_A_Wall_04_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L1_A/Mesh/SM_BLDG_CHB_L01_A_Wall_05_N1.SM_BLDG_CHB_L01_A_Wall_05_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L1_A/Mesh/SM_BLDG_CHB_L01_A_Wall_06_N1.SM_BLDG_CHB_L01_A_Wall_06_N1"
+     ],
+     "entrances": [
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L1_A/Mesh/SM_BLDG_CHB_L01_A_Entrance_01_N1.SM_BLDG_CHB_L01_A_Entrance_01_N1"
+     ],
+     "corner": "/Game/Building/CH/B/Kit_Bldg_CHB_L1_A/Mesh/SM_BLDG_CHB_L01_A_CornerEx_01_N1.SM_BLDG_CHB_L01_A_CornerEx_01_N1"
+    },
+    {
+     "level": "2",
+     "walls": [
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L2_A/Mesh/SM_BLDG_CHB_L02_A_Wall_01_N1.SM_BLDG_CHB_L02_A_Wall_01_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L2_A/Mesh/SM_BLDG_CHB_L02_A_Wall_02_N1.SM_BLDG_CHB_L02_A_Wall_02_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L2_A/Mesh/SM_BLDG_CHB_L02_A_Wall_03_N1.SM_BLDG_CHB_L02_A_Wall_03_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L2_A/Mesh/SM_BLDG_CHB_L02_A_Wall_04_N1.SM_BLDG_CHB_L02_A_Wall_04_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L2_A/Mesh/SM_BLDG_CHB_L02_A_Wall_05_N1.SM_BLDG_CHB_L02_A_Wall_05_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L2_A/Mesh/SM_BLDG_CHB_L02_A_Wall_06_N1.SM_BLDG_CHB_L02_A_Wall_06_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/B/Kit_Bldg_CHB_L2_A/Mesh/SM_BLDG_CHB_L02_A_CornerEx_01_N1.SM_BLDG_CHB_L02_A_CornerEx_01_N1"
+    },
+    {
+     "level": "3",
+     "walls": [
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L3_A/Mesh/SM_BLDG_CHB_L03_A_Wall_01_N1.SM_BLDG_CHB_L03_A_Wall_01_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L3_A/Mesh/SM_BLDG_CHB_L03_A_Wall_02_N1.SM_BLDG_CHB_L03_A_Wall_02_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L3_A/Mesh/SM_BLDG_CHB_L03_A_Wall_03_N1.SM_BLDG_CHB_L03_A_Wall_03_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L3_A/Mesh/SM_BLDG_CHB_L03_A_Wall_04_N1.SM_BLDG_CHB_L03_A_Wall_04_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L3_A/Mesh/SM_BLDG_CHB_L03_A_Wall_05_N1.SM_BLDG_CHB_L03_A_Wall_05_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L3_A/Mesh/SM_BLDG_CHB_L03_A_Wall_06_N1.SM_BLDG_CHB_L03_A_Wall_06_N1"
+     ],
+     "entrances": [
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L3_A/Mesh/SM_BLDG_CHB_L03_A_Entrance_01_N1.SM_BLDG_CHB_L03_A_Entrance_01_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L3_A/Mesh/SM_BLDG_CHB_L03_A_Entrance_02_N1.SM_BLDG_CHB_L03_A_Entrance_02_N1"
+     ],
+     "corner": "/Game/Building/CH/B/Kit_Bldg_CHB_L3_A/Mesh/SM_BLDG_CHB_L03_A_CornerEx_01_N1.SM_BLDG_CHB_L03_A_CornerEx_01_N1"
+    }
+   ],
+   "repeat": {
+    "level": "4",
+    "walls": [
+     "/Game/Building/CH/B/Kit_Bldg_CHB_L4_A/Mesh/SM_BLDG_CHB_L04_A_Wall_01_N1.SM_BLDG_CHB_L04_A_Wall_01_N1",
+     "/Game/Building/CH/B/Kit_Bldg_CHB_L4_A/Mesh/SM_BLDG_CHB_L04_A_Wall_02_N1.SM_BLDG_CHB_L04_A_Wall_02_N1",
+     "/Game/Building/CH/B/Kit_Bldg_CHB_L4_A/Mesh/SM_BLDG_CHB_L04_A_Wall_03_N1.SM_BLDG_CHB_L04_A_Wall_03_N1",
+     "/Game/Building/CH/B/Kit_Bldg_CHB_L4_A/Mesh/SM_BLDG_CHB_L04_A_Wall_05_N1.SM_BLDG_CHB_L04_A_Wall_05_N1",
+     "/Game/Building/CH/B/Kit_Bldg_CHB_L4_A/Mesh/SM_BLDG_CHB_L04_B_Wall_02_N1.SM_BLDG_CHB_L04_B_Wall_02_N1",
+     "/Game/Building/CH/B/Kit_Bldg_CHB_L4_A/Mesh/SM_BLDG_CHB_L04_B_Wall_03_N1.SM_BLDG_CHB_L04_B_Wall_03_N1"
+    ],
+    "entrances": [],
+    "corner": "/Game/Building/CH/B/Kit_Bldg_CHB_L4_A/Mesh/SM_BLDG_CHB_L04_A_CornerEx_01_N1.SM_BLDG_CHB_L04_A_CornerEx_01_N1"
+   },
+   "top": [
+    {
+     "level": "5",
+     "walls": [
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L5_A/Mesh/SM_BLDG_CHB_L05_A_Wall_01_N1.SM_BLDG_CHB_L05_A_Wall_01_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L5_A/Mesh/SM_BLDG_CHB_L05_A_Wall_02_N1.SM_BLDG_CHB_L05_A_Wall_02_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L5_A/Mesh/SM_BLDG_CHB_L05_A_Wall_03_N1.SM_BLDG_CHB_L05_A_Wall_03_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L5_A/Mesh/SM_BLDG_CHB_L05_A_Wall_04_N1.SM_BLDG_CHB_L05_A_Wall_04_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L5_A/Mesh/SM_BLDG_CHB_L05_A_Wall_05_N1.SM_BLDG_CHB_L05_A_Wall_05_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L5_B/Mesh/SM_BLDG_CHB_L05_B_Wall_01_N1.SM_BLDG_CHB_L05_B_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/B/Kit_Bldg_CHB_L5_A/Mesh/SM_BLDG_CHB_L05_A_CornerEx_01_N1.SM_BLDG_CHB_L05_A_CornerEx_01_N1"
+    },
+    {
+     "level": "6",
+     "walls": [
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L6_A/Mesh/SM_BLDG_CHB_L06_A_Wall_01_N1.SM_BLDG_CHB_L06_A_Wall_01_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L6_A/Mesh/SM_BLDG_CHB_L06_A_Wall_02_N1.SM_BLDG_CHB_L06_A_Wall_02_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L6_A/Mesh/SM_BLDG_CHB_L06_A_Wall_03_N1.SM_BLDG_CHB_L06_A_Wall_03_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L6_A/Mesh/SM_BLDG_CHB_L06_A_Wall_04_N1.SM_BLDG_CHB_L06_A_Wall_04_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L6_A/Mesh/SM_BLDG_CHB_L06_A_Wall_05_N1.SM_BLDG_CHB_L06_A_Wall_05_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L6_A/Mesh/SM_BLDG_CHB_L06_A_Wall_06_N1.SM_BLDG_CHB_L06_A_Wall_06_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/B/Kit_Bldg_CHB_L6_B/Mesh/SM_BLDG_CHB_L06_B_CornerEx_01_N1.SM_BLDG_CHB_L06_B_CornerEx_01_N1"
+    },
+    {
+     "level": "7",
+     "walls": [
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L7_A/Mesh/SM_BLDG_CHB_L07_A_Wall_01_N1.SM_BLDG_CHB_L07_A_Wall_01_N1",
+      "/Game/Building/CH/B/Kit_Bldg_CHB_L7_A/Mesh/SM_BLDG_CHB_L07_A_Wall_02_N1.SM_BLDG_CHB_L07_A_Wall_02_N1"
+     ],
+     "entrances": [],
+     "corner": ""
+    }
+   ]
+  },
+  {
+   "name": "CHC",
+   "use": [
+    "tower",
+    "office"
+   ],
+   "bottom": [
+    {
+     "level": "1",
+     "walls": [
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L1_A/Mesh/SM_BLDG_CHC_L01_A_Wall_01_N1.SM_BLDG_CHC_L01_A_Wall_01_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L1_A/Mesh/SM_BLDG_CHC_L01_A_Wall_02_N1.SM_BLDG_CHC_L01_A_Wall_02_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L1_A/Mesh/SM_BLDG_CHC_L01_A_Wall_03_N1.SM_BLDG_CHC_L01_A_Wall_03_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L1_A/Mesh/SM_BLDG_CHC_L01_A_Wall_04_N1.SM_BLDG_CHC_L01_A_Wall_04_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L1_A/Mesh/SM_BLDG_CHC_L01_A_Wall_10_N1.SM_BLDG_CHC_L01_A_Wall_10_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L1_A/Mesh/SM_BLDG_CHC_L01_A_Wall_11_N1.SM_BLDG_CHC_L01_A_Wall_11_N1"
+     ],
+     "entrances": [
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L1_A/Mesh/SM_BLDG_CHC_L01_A_Entrance_01_N1.SM_BLDG_CHC_L01_A_Entrance_01_N1"
+     ],
+     "corner": "/Game/Building/CH/C/Kit_Bldg_CHC_L1_A/Mesh/SM_BLDG_CHC_L01_A_CornerEx_01_N1.SM_BLDG_CHC_L01_A_CornerEx_01_N1"
+    },
+    {
+     "level": "2",
+     "walls": [
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L2_A/Mesh/SM_BLDG_CHC_L02_A_Wall_01_N1.SM_BLDG_CHC_L02_A_Wall_01_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L2_A/Mesh/SM_BLDG_CHC_L02_A_Wall_02_N1.SM_BLDG_CHC_L02_A_Wall_02_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L2_A/Mesh/SM_BLDG_CHC_L02_A_Wall_03_N1.SM_BLDG_CHC_L02_A_Wall_03_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L2_A/Mesh/SM_BLDG_CHC_L02_A_Wall_04_N1.SM_BLDG_CHC_L02_A_Wall_04_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L2_A/Mesh/SM_BLDG_CHC_L02_A_Wall_09_N1.SM_BLDG_CHC_L02_A_Wall_09_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L2_A/Mesh/SM_BLDG_CHC_L02_A_Wall_10_N1.SM_BLDG_CHC_L02_A_Wall_10_N1"
+     ],
+     "entrances": [
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L2_A/Mesh/SM_BLDG_CHC_L02_A_Entrance_01_N1.SM_BLDG_CHC_L02_A_Entrance_01_N1"
+     ],
+     "corner": "/Game/Building/CH/C/Kit_Bldg_CHC_L2_A/Mesh/SM_BLDG_CHC_L02_A_CornerEx_01_N1.SM_BLDG_CHC_L02_A_CornerEx_01_N1"
+    },
+    {
+     "level": "3",
+     "walls": [
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L3_A/Mesh/SM_BLDG_CHC_L03_A_Wall_01_N1.SM_BLDG_CHC_L03_A_Wall_01_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L3_A/Mesh/SM_BLDG_CHC_L03_A_Wall_02_N1.SM_BLDG_CHC_L03_A_Wall_02_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L3_A/Mesh/SM_BLDG_CHC_L03_A_Wall_03_N1.SM_BLDG_CHC_L03_A_Wall_03_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L3_A/Mesh/SM_BLDG_CHC_L03_A_Wall_04_N1.SM_BLDG_CHC_L03_A_Wall_04_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L3_A/Mesh/SM_BLDG_CHC_L03_A_Wall_08_N1.SM_BLDG_CHC_L03_A_Wall_08_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L3_A/Mesh/SM_BLDG_CHC_L03_A_Wall_09_N1.SM_BLDG_CHC_L03_A_Wall_09_N1"
+     ],
+     "entrances": [
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L3_A/Mesh/SM_BLDG_CHC_L03_A_Entrance_01_N1.SM_BLDG_CHC_L03_A_Entrance_01_N1"
+     ],
+     "corner": "/Game/Building/CH/C/Kit_Bldg_CHC_L3_A/Mesh/SM_BLDG_CHC_L03_A_CornerEx_01_N1.SM_BLDG_CHC_L03_A_CornerEx_01_N1"
+    },
+    {
+     "level": "4",
+     "walls": [
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L4_A/Mesh/SM_BLDG_CHC_L04_A_Wall_01_N1.SM_BLDG_CHC_L04_A_Wall_01_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L4_A/Mesh/SM_BLDG_CHC_L04_A_Wall_02_N1.SM_BLDG_CHC_L04_A_Wall_02_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L4_A/Mesh/SM_BLDG_CHC_L04_A_Wall_03_N1.SM_BLDG_CHC_L04_A_Wall_03_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L4_A/Mesh/SM_BLDG_CHC_L04_A_Wall_04_N1.SM_BLDG_CHC_L04_A_Wall_04_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L4_A/Mesh/SM_BLDG_CHC_L04_A_Wall_08_N1.SM_BLDG_CHC_L04_A_Wall_08_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L4_A/Mesh/SM_BLDG_CHC_L04_A_Wall_09_N1.SM_BLDG_CHC_L04_A_Wall_09_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/C/Kit_Bldg_CHC_L4_A/Mesh/SM_BLDG_CHC_L04_A_CornerEx_01_N1.SM_BLDG_CHC_L04_A_CornerEx_01_N1"
+    },
+    {
+     "level": "5",
+     "walls": [
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L5_A/Mesh/SM_BLDG_CHC_L05_A_Wall_01_N1.SM_BLDG_CHC_L05_A_Wall_01_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L5_A/Mesh/SM_BLDG_CHC_L05_A_Wall_02_N1.SM_BLDG_CHC_L05_A_Wall_02_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L5_A/Mesh/SM_BLDG_CHC_L05_A_Wall_04_N1.SM_BLDG_CHC_L05_A_Wall_04_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L5_A/Mesh/SM_BLDG_CHC_L05_A_Wall_05_N1.SM_BLDG_CHC_L05_A_Wall_05_N1"
+     ],
+     "entrances": [
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L5_A/Mesh/SM_BLDG_CHC_L05_A_Entrance_01_N1.SM_BLDG_CHC_L05_A_Entrance_01_N1"
+     ],
+     "corner": "/Game/Building/CH/C/Kit_Bldg_CHC_L5_A/Mesh/SM_BLDG_CHC_L05_A_CornerEx_01_N1.SM_BLDG_CHC_L05_A_CornerEx_01_N1"
+    },
+    {
+     "level": "6",
+     "walls": [
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L6_A/Mesh/SM_BLDG_CHC_L06_A_Wall_01_N1.SM_BLDG_CHC_L06_A_Wall_01_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L6_A/Mesh/SM_BLDG_CHC_L06_A_Wall_02_N1.SM_BLDG_CHC_L06_A_Wall_02_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L6_A/Mesh/SM_BLDG_CHC_L06_A_Wall_03_N1.SM_BLDG_CHC_L06_A_Wall_03_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L6_A/Mesh/SM_BLDG_CHC_L06_A_Wall_04_N1.SM_BLDG_CHC_L06_A_Wall_04_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L6_A/Mesh/SM_BLDG_CHC_L06_A_Wall_05_N1.SM_BLDG_CHC_L06_A_Wall_05_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L6_A/Mesh/SM_BLDG_CHC_L06_A_Wall_08_N1.SM_BLDG_CHC_L06_A_Wall_08_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/C/Kit_Bldg_CHC_L6_A/Mesh/SM_BLDG_CHC_L06_A_CornerEx_01_N1.SM_BLDG_CHC_L06_A_CornerEx_01_N1"
+    },
+    {
+     "level": "7",
+     "walls": [
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L7_A/Mesh/SM_BLDG_CHC_L07_A_Wall_01_N1.SM_BLDG_CHC_L07_A_Wall_01_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L7_A/Mesh/SM_BLDG_CHC_L07_A_Wall_02_N1.SM_BLDG_CHC_L07_A_Wall_02_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L7_A/Mesh/SM_BLDG_CHC_L07_A_Wall_03_N1.SM_BLDG_CHC_L07_A_Wall_03_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L7_A/Mesh/SM_BLDG_CHC_L07_A_Wall_04_N1.SM_BLDG_CHC_L07_A_Wall_04_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L7_A/Mesh/SM_BLDG_CHC_L07_A_Wall_05_N1.SM_BLDG_CHC_L07_A_Wall_05_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L7_A/Mesh/SM_BLDG_CHC_L07_A_Wall_07_N1.SM_BLDG_CHC_L07_A_Wall_07_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/C/Kit_Bldg_CHC_L7_A/Mesh/SM_BLDG_CHC_L07_A_CornerEx_01_N1.SM_BLDG_CHC_L07_A_CornerEx_01_N1"
+    }
+   ],
+   "repeat": {
+    "level": "9",
+    "walls": [
+     "/Game/Building/CH/C/Kit_Bldg_CHC_L9_A/Mesh/SM_BLDG_CHC_L09_A_Wall_01_N1.SM_BLDG_CHC_L09_A_Wall_01_N1",
+     "/Game/Building/CH/C/Kit_Bldg_CHC_L9_A/Mesh/SM_BLDG_CHC_L09_A_Wall_02_N1.SM_BLDG_CHC_L09_A_Wall_02_N1",
+     "/Game/Building/CH/C/Kit_Bldg_CHC_L9_A/Mesh/SM_BLDG_CHC_L09_A_Wall_03_N1.SM_BLDG_CHC_L09_A_Wall_03_N1",
+     "/Game/Building/CH/C/Kit_Bldg_CHC_L9_A/Mesh/SM_BLDG_CHC_L09_A_Wall_04_N1.SM_BLDG_CHC_L09_A_Wall_04_N1",
+     "/Game/Building/CH/C/Kit_Bldg_CHC_L9_A/Mesh/SM_BLDG_CHC_L09_A_Wall_05_N1.SM_BLDG_CHC_L09_A_Wall_05_N1",
+     "/Game/Building/CH/C/Kit_Bldg_CHC_L9_A/Mesh/SM_BLDG_CHC_L09_A_Wall_07_N1.SM_BLDG_CHC_L09_A_Wall_07_N1"
+    ],
+    "entrances": [],
+    "corner": "/Game/Building/CH/C/Kit_Bldg_CHC_L9_A/Mesh/SM_BLDG_CHC_L09_A_CornerEx_01_N1.SM_BLDG_CHC_L09_A_CornerEx_01_N1"
+   },
+   "top": [
+    {
+     "level": "10",
+     "walls": [
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L10_A/Mesh/SM_BLDG_CHC_L10_A_Wall_01_N1.SM_BLDG_CHC_L10_A_Wall_01_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L10_A/Mesh/SM_BLDG_CHC_L10_A_Wall_02_N1.SM_BLDG_CHC_L10_A_Wall_02_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L10_A/Mesh/SM_BLDG_CHC_L10_A_Wall_03_N1.SM_BLDG_CHC_L10_A_Wall_03_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L10_A/Mesh/SM_BLDG_CHC_L10_A_Wall_04_N1.SM_BLDG_CHC_L10_A_Wall_04_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L10_A/Mesh/SM_BLDG_CHC_L10_A_Wall_05_N1.SM_BLDG_CHC_L10_A_Wall_05_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L10_A/Mesh/SM_BLDG_CHC_L10_A_Wall_07_N1.SM_BLDG_CHC_L10_A_Wall_07_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/C/Kit_Bldg_CHC_L10_A/Mesh/SM_BLDG_CHC_L10_A_CornerEx_01_N1.SM_BLDG_CHC_L10_A_CornerEx_01_N1"
+    },
+    {
+     "level": "11",
+     "walls": [
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L11_A/Mesh/SM_BLDG_CHC_L11_A_Wall_01_N1.SM_BLDG_CHC_L11_A_Wall_01_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L11_A/Mesh/SM_BLDG_CHC_L11_A_Wall_02_N1.SM_BLDG_CHC_L11_A_Wall_02_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L11_A/Mesh/SM_BLDG_CHC_L11_A_Wall_03_N1.SM_BLDG_CHC_L11_A_Wall_03_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L11_A/Mesh/SM_BLDG_CHC_L11_A_Wall_04_N1.SM_BLDG_CHC_L11_A_Wall_04_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L11_A/Mesh/SM_BLDG_CHC_L11_A_Wall_05_N1.SM_BLDG_CHC_L11_A_Wall_05_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L11_A/Mesh/SM_BLDG_CHC_L11_A_Wall_07_N1.SM_BLDG_CHC_L11_A_Wall_07_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/C/Kit_Bldg_CHC_L11_A/Mesh/SM_BLDG_CHC_L11_A_CornerEx_01_N1.SM_BLDG_CHC_L11_A_CornerEx_01_N1"
+    },
+    {
+     "level": "12",
+     "walls": [
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L12_A/Mesh/SM_BLDG_CHC_L12_A_Wall_01_N1.SM_BLDG_CHC_L12_A_Wall_01_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L12_A/Mesh/SM_BLDG_CHC_L12_A_Wall_02_N1.SM_BLDG_CHC_L12_A_Wall_02_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L12_A/Mesh/SM_BLDG_CHC_L12_A_Wall_03_N1.SM_BLDG_CHC_L12_A_Wall_03_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L12_A/Mesh/SM_BLDG_CHC_L12_A_Wall_04_N1.SM_BLDG_CHC_L12_A_Wall_04_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L12_A/Mesh/SM_BLDG_CHC_L12_A_Wall_05_N1.SM_BLDG_CHC_L12_A_Wall_05_N1",
+      "/Game/Building/CH/C/Kit_Bldg_CHC_L12_A/Mesh/SM_BLDG_CHC_L12_A_Wall_07_N1.SM_BLDG_CHC_L12_A_Wall_07_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/C/Kit_Bldg_CHC_L12_A/Mesh/SM_BLDG_CHC_L12_A_CornerEx_01_N1.SM_BLDG_CHC_L12_A_CornerEx_01_N1"
+    }
+   ]
+  },
+  {
+   "name": "CHD",
+   "use": [
+    "warehouse",
+    "midrise"
+   ],
+   "bottom": [
+    {
+     "level": "1",
+     "walls": [
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L1_A/Mesh/SM_BLDG_CHD_L1_A_Wall_01_N1.SM_BLDG_CHD_L1_A_Wall_01_N1",
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L1_A/Mesh/SM_BLDG_CHD_L1_A_Wall_02_N1.SM_BLDG_CHD_L1_A_Wall_02_N1",
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L1_A/Mesh/SM_BLDG_CHD_L1_A_Wall_04_N1.SM_BLDG_CHD_L1_A_Wall_04_N1",
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L1_A/Mesh/SM_BLDG_CHD_L1_A_Wall_05_N1.SM_BLDG_CHD_L1_A_Wall_05_N1"
+     ],
+     "entrances": [
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L1_A/Mesh/SM_BLDG_CHD_L1_A_Entrance_01_N1.SM_BLDG_CHD_L1_A_Entrance_01_N1"
+     ],
+     "corner": "/Game/Building/CH/D/Kit_Bldg_CHD_L1_A/Mesh/SM_BLDG_CHD_L1_A_CornerEx_01_N1.SM_BLDG_CHD_L1_A_CornerEx_01_N1"
+    },
+    {
+     "level": "2",
+     "walls": [
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L2_A/Mesh/SM_BLDG_CHD_L2_A_Wall_01_N1.SM_BLDG_CHD_L2_A_Wall_01_N1",
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L2_A/Mesh/SM_BLDG_CHD_L2_A_Wall_02_N1.SM_BLDG_CHD_L2_A_Wall_02_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/D/Kit_Bldg_CHD_L2_A/Mesh/SM_BLDG_CHD_L2_A_CornerEx_01_N1.SM_BLDG_CHD_L2_A_CornerEx_01_N1"
+    },
+    {
+     "level": "201",
+     "walls": [
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L201_A/Mesh/SM_BLDG_CHD_L201_A_Wall_01_N1.SM_BLDG_CHD_L201_A_Wall_01_N1",
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L201_A/Mesh/SM_BLDG_CHD_L201_A_Wall_02_N1.SM_BLDG_CHD_L201_A_Wall_02_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/D/Kit_Bldg_CHD_L201_A/Mesh/SM_BLDG_CHD_L201_A_CornerEx_01_N1.SM_BLDG_CHD_L201_A_CornerEx_01_N1"
+    },
+    {
+     "level": "3",
+     "walls": [
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L3_A/Mesh/SM_BLDG_CHD_L3_A_Wall_01_N1.SM_BLDG_CHD_L3_A_Wall_01_N1",
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L3_A/Mesh/SM_BLDG_CHD_L3_A_Wall_02_N1.SM_BLDG_CHD_L3_A_Wall_02_N1",
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L3_A/Mesh/SM_BLDG_CHD_L3_A_Wall_03_N1.SM_BLDG_CHD_L3_A_Wall_03_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/D/Kit_Bldg_CHD_L3_A/Mesh/SM_BLDG_CHD_L3_A_CornerEx_01_N1.SM_BLDG_CHD_L3_A_CornerEx_01_N1"
+    }
+   ],
+   "repeat": {
+    "level": "4",
+    "walls": [
+     "/Game/Building/CH/D/Kit_Bldg_CHD_L4_A/Mesh/SM_BLDG_CHD_L4_A_Wall_01_N1.SM_BLDG_CHD_L4_A_Wall_01_N1",
+     "/Game/Building/CH/D/Kit_Bldg_CHD_L4_A/Mesh/SM_BLDG_CHD_L4_A_Wall_02_N1.SM_BLDG_CHD_L4_A_Wall_02_N1",
+     "/Game/Building/CH/D/Kit_Bldg_CHD_L4_A/Mesh/SM_BLDG_CHD_L4_A_Wall_03_N1.SM_BLDG_CHD_L4_A_Wall_03_N1"
+    ],
+    "entrances": [],
+    "corner": "/Game/Building/CH/D/Kit_Bldg_CHD_L4_A/Mesh/SM_BLDG_CHD_L4_A_CornerEx_01_N1.SM_BLDG_CHD_L4_A_CornerEx_01_N1"
+   },
+   "top": [
+    {
+     "level": "5",
+     "walls": [
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L5_A/Mesh/SM_BLDG_CHD_L5_A_Wall_01_N1.SM_BLDG_CHD_L5_A_Wall_01_N1",
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L5_A/Mesh/SM_BLDG_CHD_L5_A_Wall_02_N1.SM_BLDG_CHD_L5_A_Wall_02_N1",
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L5_A/Mesh/SM_BLDG_CHD_L5_A_Wall_03_N1.SM_BLDG_CHD_L5_A_Wall_03_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/D/Kit_Bldg_CHD_L5_A/Mesh/SM_BLDG_CHD_L5_A_CornerEx_01_N1.SM_BLDG_CHD_L5_A_CornerEx_01_N1"
+    },
+    {
+     "level": "6",
+     "walls": [
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L6_A/Mesh/SM_BLDG_CHD_L6_A_Wall_01_N1.SM_BLDG_CHD_L6_A_Wall_01_N1",
+      "/Game/Building/CH/D/Kit_Bldg_CHD_L6_A/Mesh/SM_BLDG_CHD_L6_A_Wall_02_N1.SM_BLDG_CHD_L6_A_Wall_02_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/D/Kit_Bldg_CHD_L6_A/Mesh/SM_BLDG_CHD_L6_A_CornerEx_01_N1.SM_BLDG_CHD_L6_A_CornerEx_01_N1"
+    }
+   ]
+  },
+  {
+   "name": "CHE",
+   "use": [
+    "tower",
+    "condo",
+    "hotel"
+   ],
+   "bottom": [
+    {
+     "level": "1",
+     "walls": [
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L1_A/Mesh/SM_BLDG_CHE_L1_A_Wall_01_N1.SM_BLDG_CHE_L1_A_Wall_01_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L1_A/Mesh/SM_BLDG_CHE_L1_A_Wall_02_N1.SM_BLDG_CHE_L1_A_Wall_02_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L1_A/Mesh/SM_BLDG_CHE_L1_A_Wall_03_N1.SM_BLDG_CHE_L1_A_Wall_03_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L1_A/Mesh/SM_BLDG_CHE_L1_A_Wall_04_N1.SM_BLDG_CHE_L1_A_Wall_04_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L1_B/Mesh/SM_BLDG_CHE_L1_B_Wall_01_N1.SM_BLDG_CHE_L1_B_Wall_01_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L1_B/Mesh/SM_BLDG_CHE_L1_B_Wall_02_N1.SM_BLDG_CHE_L1_B_Wall_02_N1"
+     ],
+     "entrances": [
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L1_A/Mesh/SM_BLDG_CHE_L1_A_Entrance_01_N1.SM_BLDG_CHE_L1_A_Entrance_01_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L1_A/Mesh/SM_BLDG_CHE_L1_A_Entrance_02_N1.SM_BLDG_CHE_L1_A_Entrance_02_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L1_A/Mesh/SM_BLDG_CHE_L1_A_Entrance_03_N1.SM_BLDG_CHE_L1_A_Entrance_03_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L1_A/Mesh/SM_BLDG_CHE_L1_A_Entrance_04_N1.SM_BLDG_CHE_L1_A_Entrance_04_N1"
+     ],
+     "corner": "/Game/Building/CH/E/Kit_Bldg_CHE_L1_A/Mesh/SM_BLDG_CHE_L1_A_CornerEx_01_N1.SM_BLDG_CHE_L1_A_CornerEx_01_N1"
+    },
+    {
+     "level": "2",
+     "walls": [
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L2_A/Mesh/SM_BLDG_CHE_L2_A_Wall_01_N1.SM_BLDG_CHE_L2_A_Wall_01_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L2_A/Mesh/SM_BLDG_CHE_L2_A_Wall_02_N1.SM_BLDG_CHE_L2_A_Wall_02_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L2_A/Mesh/SM_BLDG_CHE_L2_A_Wall_03_N1.SM_BLDG_CHE_L2_A_Wall_03_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L2_A/Mesh/SM_BLDG_CHE_L2_A_Wall_04_N1.SM_BLDG_CHE_L2_A_Wall_04_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L2_B/Mesh/SM_BLDG_CHE_L2_B_Wall_01_N1.SM_BLDG_CHE_L2_B_Wall_01_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L2_B/Mesh/SM_BLDG_CHE_L2_B_Wall_02_N1.SM_BLDG_CHE_L2_B_Wall_02_N1"
+     ],
+     "entrances": [
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L2_A/Mesh/SM_BLDG_CHE_L2_A_Entrance_02_N1.SM_BLDG_CHE_L2_A_Entrance_02_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L2_A/Mesh/SM_BLDG_CHE_L2_A_Entrance_03_N1.SM_BLDG_CHE_L2_A_Entrance_03_N1"
+     ],
+     "corner": "/Game/Building/CH/E/Kit_Bldg_CHE_L2_A/Mesh/SM_BLDG_CHE_L2_A_CornerEx_01_N1.SM_BLDG_CHE_L2_A_CornerEx_01_N1"
+    },
+    {
+     "level": "3",
+     "walls": [
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L3_A/Mesh/SM_BLDG_CHE_L3_A_Wall_01_N1.SM_BLDG_CHE_L3_A_Wall_01_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L3_A/Mesh/SM_BLDG_CHE_L3_A_Wall_02_N1.SM_BLDG_CHE_L3_A_Wall_02_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L3_A/Mesh/SM_BLDG_CHE_L3_A_Wall_03_N1.SM_BLDG_CHE_L3_A_Wall_03_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L3_A/Mesh/SM_BLDG_CHE_L3_A_Wall_04_N1.SM_BLDG_CHE_L3_A_Wall_04_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L3_B/Mesh/SM_BLDG_CHE_L3_B_Wall_01_N1.SM_BLDG_CHE_L3_B_Wall_01_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L3_B/Mesh/SM_BLDG_CHE_L3_B_Wall_02_N1.SM_BLDG_CHE_L3_B_Wall_02_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/E/Kit_Bldg_CHE_L3_A/Mesh/SM_BLDG_CHE_L3_A_CornerEx_01_N1.SM_BLDG_CHE_L3_A_CornerEx_01_N1"
+    },
+    {
+     "level": "4",
+     "walls": [
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L4_A/Mesh/SM_BLDG_CHE_L4_A_Wall_01_N1.SM_BLDG_CHE_L4_A_Wall_01_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L4_A/Mesh/SM_BLDG_CHE_L4_A_Wall_02_N1.SM_BLDG_CHE_L4_A_Wall_02_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L4_A/Mesh/SM_BLDG_CHE_L4_A_Wall_03_N1.SM_BLDG_CHE_L4_A_Wall_03_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L4_A/Mesh/SM_BLDG_CHE_L4_A_Wall_04_N1.SM_BLDG_CHE_L4_A_Wall_04_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L4_B/Mesh/SM_BLDG_CHE_L4_B_Wall_01_N1.SM_BLDG_CHE_L4_B_Wall_01_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L4_B/Mesh/SM_BLDG_CHE_L4_B_Wall_02_N1.SM_BLDG_CHE_L4_B_Wall_02_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/E/Kit_Bldg_CHE_L4_A/Mesh/SM_BLDG_CHE_L4_A_CornerEx_01_N1.SM_BLDG_CHE_L4_A_CornerEx_01_N1"
+    },
+    {
+     "level": "5",
+     "walls": [
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L5_B/Mesh/SM_BLDG_CHE_L5_B_Wall_01_N1.SM_BLDG_CHE_L5_B_Wall_01_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L5_B/Mesh/SM_BLDG_CHE_L5_B_Wall_02_N1.SM_BLDG_CHE_L5_B_Wall_02_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L5_B/Mesh/SM_BLDG_CHE_L5_B_Wall_03_N1.SM_BLDG_CHE_L5_B_Wall_03_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L5_B/Mesh/SM_BLDG_CHE_L5_B_Wall_04_N1.SM_BLDG_CHE_L5_B_Wall_04_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L5_B/Mesh/SM_BLDG_CHE_L5_B_Wall_06_N1.SM_BLDG_CHE_L5_B_Wall_06_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L5_B/Mesh/SM_BLDG_CHE_L5_B_Wall_07_N1.SM_BLDG_CHE_L5_B_Wall_07_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/E/Kit_Bldg_CHE_L5_B/Mesh/SM_BLDG_CHE_L5_B_CornerEx_01_N1.SM_BLDG_CHE_L5_B_CornerEx_01_N1"
+    }
+   ],
+   "repeat": {
+    "level": "6",
+    "walls": [
+     "/Game/Building/CH/E/Kit_Bldg_CHE_L6_B/Mesh/SM_BLDG_CHE_L6_B_Wall_01_N1.SM_BLDG_CHE_L6_B_Wall_01_N1",
+     "/Game/Building/CH/E/Kit_Bldg_CHE_L6_B/Mesh/SM_BLDG_CHE_L6_B_Wall_02_N1.SM_BLDG_CHE_L6_B_Wall_02_N1",
+     "/Game/Building/CH/E/Kit_Bldg_CHE_L6_B/Mesh/SM_BLDG_CHE_L6_B_Wall_03_N1.SM_BLDG_CHE_L6_B_Wall_03_N1",
+     "/Game/Building/CH/E/Kit_Bldg_CHE_L6_B/Mesh/SM_BLDG_CHE_L6_B_Wall_04_N1.SM_BLDG_CHE_L6_B_Wall_04_N1",
+     "/Game/Building/CH/E/Kit_Bldg_CHE_L6_B/Mesh/SM_BLDG_CHE_L6_B_Wall_05_N1.SM_BLDG_CHE_L6_B_Wall_05_N1",
+     "/Game/Building/CH/E/Kit_Bldg_CHE_L6_B/Mesh/SM_BLDG_CHE_L6_B_Wall_06_N1.SM_BLDG_CHE_L6_B_Wall_06_N1"
+    ],
+    "entrances": [],
+    "corner": "/Game/Building/CH/E/Kit_Bldg_CHE_L6_B/Mesh/SM_BLDG_CHE_L6_B_CornerEx_01_N1.SM_BLDG_CHE_L6_B_CornerEx_01_N1"
+   },
+   "top": [
+    {
+     "level": "7",
+     "walls": [
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L7_B/Mesh/SM_BLDG_CHE_L7_B_Wall_01_N1.SM_BLDG_CHE_L7_B_Wall_01_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L7_B/Mesh/SM_BLDG_CHE_L7_B_Wall_02_N1.SM_BLDG_CHE_L7_B_Wall_02_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L7_B/Mesh/SM_BLDG_CHE_L7_B_Wall_03_N1.SM_BLDG_CHE_L7_B_Wall_03_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L7_B/Mesh/SM_BLDG_CHE_L7_B_Wall_04_N1.SM_BLDG_CHE_L7_B_Wall_04_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L7_B/Mesh/SM_BLDG_CHE_L7_B_Wall_05_N1.SM_BLDG_CHE_L7_B_Wall_05_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L7_B/Mesh/SM_BLDG_CHE_L7_B_Wall_06_N1.SM_BLDG_CHE_L7_B_Wall_06_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/E/Kit_Bldg_CHE_L7_B/Mesh/SM_BLDG_CHE_L7_B_CornerEx_01_N1.SM_BLDG_CHE_L7_B_CornerEx_01_N1"
+    },
+    {
+     "level": "8",
+     "walls": [
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L8_B/Mesh/SM_BLDG_CHE_L8_B_Wall_02_N1.SM_BLDG_CHE_L8_B_Wall_02_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L8_B/Mesh/SM_BLDG_CHE_L8_B_Wall_03_N1.SM_BLDG_CHE_L8_B_Wall_03_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L8_B/Mesh/SM_BLDG_CHE_L8_B_Wall_05_N1.SM_BLDG_CHE_L8_B_Wall_05_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L8_B/Mesh/SM_BLDG_CHE_L8_B_Wall_06_N1.SM_BLDG_CHE_L8_B_Wall_06_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L8_B/Mesh/SM_BLDG_CHE_L8_B_Wall_07_N1.SM_BLDG_CHE_L8_B_Wall_07_N1",
+      "/Game/Building/CH/E/Kit_Bldg_CHE_L8_B/Mesh/SM_BLDG_CHE_L8_B_Wall_08_N1.SM_BLDG_CHE_L8_B_Wall_08_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/E/Kit_Bldg_CHE_L8_B/Mesh/SM_BLDG_CHE_L8_B_CornerEx_01_N1.SM_BLDG_CHE_L8_B_CornerEx_01_N1"
+    }
+   ]
+  },
+  {
+   "name": "CHF",
+   "use": [
+    "midrise",
+    "deco"
+   ],
+   "bottom": [
+    {
+     "level": "1",
+     "walls": [
+      "/Game/Building/CH/F/Kit_Bldg_CHF_L1_A/Mesh/SM_BLDG_CHF_L01_A_Wall_01_N1.SM_BLDG_CHF_L01_A_Wall_01_N1",
+      "/Game/Building/CH/F/Kit_Bldg_CHF_L1_A/Mesh/SM_BLDG_CHF_L01_A_Wall_02_N1.SM_BLDG_CHF_L01_A_Wall_02_N1",
+      "/Game/Building/CH/F/Kit_Bldg_CHF_L1_A/Mesh/SM_BLDG_CHF_L01_A_Wall_03_N1.SM_BLDG_CHF_L01_A_Wall_03_N1",
+      "/Game/Building/CH/F/Kit_Bldg_CHF_L1_A/Mesh/SM_BLDG_CHF_L01_A_Wall_04_L_N.SM_BLDG_CHF_L01_A_Wall_04_L_N",
+      "/Game/Building/CH/F/Kit_Bldg_CHF_L1_A/Mesh/SM_BLDG_CHF_L01_A_Wall_04_N1.SM_BLDG_CHF_L01_A_Wall_04_N1",
+      "/Game/Building/CH/F/Kit_Bldg_CHF_L1_A/Mesh/SM_BLDG_CHF_L01_A_Wall_04_R_N1.SM_BLDG_CHF_L01_A_Wall_04_R_N1"
+     ],
+     "entrances": [
+      "/Game/Building/CH/F/Kit_Bldg_CHF_L1_A/Mesh/SM_BLDG_CHF_L01_A_Entrance_01_N1.SM_BLDG_CHF_L01_A_Entrance_01_N1",
+      "/Game/Building/CH/F/Kit_Bldg_CHF_L1_A/Mesh/SM_BLDG_CHF_L01_A_Entrance_02_N1.SM_BLDG_CHF_L01_A_Entrance_02_N1"
+     ],
+     "corner": "/Game/Building/CH/F/Kit_Bldg_CHF_L1_A/Mesh/SM_BLDG_CHF_L01_A_CornerEx_01_N1.SM_BLDG_CHF_L01_A_CornerEx_01_N1"
+    }
+   ],
+   "repeat": {
+    "level": "2",
+    "walls": [
+     "/Game/Building/CH/F/Kit_Bldg_CHF_L2_A/Mesh/SM_BLDG_CHF_L02_A_Wall_01_N1.SM_BLDG_CHF_L02_A_Wall_01_N1",
+     "/Game/Building/CH/F/Kit_Bldg_CHF_L2_A/Mesh/SM_BLDG_CHF_L02_A_Wall_02_N1.SM_BLDG_CHF_L02_A_Wall_02_N1",
+     "/Game/Building/CH/F/Kit_Bldg_CHF_L2_A/Mesh/SM_BLDG_CHF_L02_A_Wall_03_N1.SM_BLDG_CHF_L02_A_Wall_03_N1",
+     "/Game/Building/CH/F/Kit_Bldg_CHF_L2_A/Mesh/SM_BLDG_CHF_L02_A_Wall_04_N1.SM_BLDG_CHF_L02_A_Wall_04_N1",
+     "/Game/Building/CH/F/Kit_Bldg_CHF_L2_A/Mesh/SM_BLDG_CHF_L02_A_Wall_05_N1.SM_BLDG_CHF_L02_A_Wall_05_N1",
+     "/Game/Building/CH/F/Kit_Bldg_CHF_L2_A/Mesh/SM_BLDG_CHF_L02_A_Wall_06_N1.SM_BLDG_CHF_L02_A_Wall_06_N1"
+    ],
+    "entrances": [],
+    "corner": "/Game/Building/CH/F/Kit_Bldg_CHF_L2_A/Mesh/SM_BLDG_CHF_L02_A_CornerEx_01_N1.SM_BLDG_CHF_L02_A_CornerEx_01_N1"
+   },
+   "top": [
+    {
+     "level": "4",
+     "walls": [
+      "/Game/Building/CH/F/Kit_Bldg_CHF_L4_A/Mesh/SM_BLDG_CHF_L04_A_Wall_01_N1.SM_BLDG_CHF_L04_A_Wall_01_N1",
+      "/Game/Building/CH/F/Kit_Bldg_CHF_L4_A/Mesh/SM_BLDG_CHF_L04_A_Wall_03_N1.SM_BLDG_CHF_L04_A_Wall_03_N1",
+      "/Game/Building/CH/F/Kit_Bldg_CHF_L4_A/Mesh/SM_BLDG_CHF_L04_A_Wall_04_N1.SM_BLDG_CHF_L04_A_Wall_04_N1",
+      "/Game/Building/CH/F/Kit_Bldg_CHF_L4_A/Mesh/SM_BLDG_CHF_L04_A_Wall_08_N1.SM_BLDG_CHF_L04_A_Wall_08_N1",
+      "/Game/Building/CH/F/Kit_Bldg_CHF_L4_A/Mesh/SM_BLDG_CHF_L04_A_Wall_09_N1.SM_BLDG_CHF_L04_A_Wall_09_N1",
+      "/Game/Building/CH/F/Kit_Bldg_CHF_L4_A/Mesh/SM_BLDG_CHF_L04_A_Wall_10_N1.SM_BLDG_CHF_L04_A_Wall_10_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/F/Kit_Bldg_CHF_L4_A/Mesh/SM_BLDG_CHF_L04_A_CornerEx_01_N1.SM_BLDG_CHF_L04_A_CornerEx_01_N1"
+    }
+   ]
+  },
+  {
+   "name": "CHG",
+   "use": [
+    "midrise",
+    "apartment",
+    "deco"
+   ],
+   "bottom": [
+    {
+     "level": "1",
+     "walls": [
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L1_A/Mesh/SM_BLDG_CHG_L01_A_Wall_01_N1.SM_BLDG_CHG_L01_A_Wall_01_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L1_A/Mesh/SM_BLDG_CHG_L01_A_Wall_02_N1.SM_BLDG_CHG_L01_A_Wall_02_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L1_A/Mesh/SM_BLDG_CHG_L01_A_Wall_03_N1.SM_BLDG_CHG_L01_A_Wall_03_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L1_A/Mesh/SM_BLDG_CHG_L01_A_Wall_04_N1.SM_BLDG_CHG_L01_A_Wall_04_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L1_A/Mesh/SM_BLDG_CHG_L01_A_Wall_05_N1.SM_BLDG_CHG_L01_A_Wall_05_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L1_C/Mesh/SM_BLDG_CHG_L01_C_Wall_01_N1.SM_BLDG_CHG_L01_C_Wall_01_N1"
+     ],
+     "entrances": [
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L1_A/Mesh/SM_BLDG_CHG_L01_A_Entrance_01_N1.SM_BLDG_CHG_L01_A_Entrance_01_N1"
+     ],
+     "corner": "/Game/Building/CH/G/Kit_Bldg_CHG_L1_A/Mesh/SM_BLDG_CHG_L01_A_CornerEx_01_N1.SM_BLDG_CHG_L01_A_CornerEx_01_N1"
+    },
+    {
+     "level": "3",
+     "walls": [
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L3_A/Mesh/SM_BLDG_CHG_L03_A_Wall_01_N1.SM_BLDG_CHG_L03_A_Wall_01_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L3_A/Mesh/SM_BLDG_CHG_L03_A_Wall_02_N1.SM_BLDG_CHG_L03_A_Wall_02_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L3_A/Mesh/SM_BLDG_CHG_L03_A_Wall_03_N1.SM_BLDG_CHG_L03_A_Wall_03_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L3_A/Mesh/SM_BLDG_CHG_L03_A_Wall_04_N1.SM_BLDG_CHG_L03_A_Wall_04_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L3_A/Mesh/SM_BLDG_CHG_L03_A_Wall_05_N1.SM_BLDG_CHG_L03_A_Wall_05_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L3_C/Mesh/SM_BLDG_CHG_L03_C_Wall_01_N1.SM_BLDG_CHG_L03_C_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/G/Kit_Bldg_CHG_L3_A/Mesh/SM_BLDG_CHG_L03_A_CornerEx_01_N1.SM_BLDG_CHG_L03_A_CornerEx_01_N1"
+    }
+   ],
+   "repeat": {
+    "level": "4",
+    "walls": [
+     "/Game/Building/CH/G/Kit_Bldg_CHG_L4_B/Mesh/SM_BLDG_CHG_L04_B_Wall_01_N1.SM_BLDG_CHG_L04_B_Wall_01_N1",
+     "/Game/Building/CH/G/Kit_Bldg_CHG_L4_B/Mesh/SM_BLDG_CHG_L04_B_Wall_02_N1.SM_BLDG_CHG_L04_B_Wall_02_N1",
+     "/Game/Building/CH/G/Kit_Bldg_CHG_L4_B/Mesh/SM_BLDG_CHG_L04_B_Wall_03_N1.SM_BLDG_CHG_L04_B_Wall_03_N1",
+     "/Game/Building/CH/G/Kit_Bldg_CHG_L4_B/Mesh/SM_BLDG_CHG_L04_B_Wall_04_N1.SM_BLDG_CHG_L04_B_Wall_04_N1",
+     "/Game/Building/CH/G/Kit_Bldg_CHG_L4_B/Mesh/SM_BLDG_CHG_L04_B_Wall_05_N1.SM_BLDG_CHG_L04_B_Wall_05_N1",
+     "/Game/Building/CH/G/Kit_Bldg_CHG_L4_B/Mesh/SM_BLDG_CHG_L04_B_Wall_06_N1.SM_BLDG_CHG_L04_B_Wall_06_N1"
+    ],
+    "entrances": [],
+    "corner": "/Game/Building/CH/G/Kit_Bldg_CHG_L4_B/Mesh/SM_BLDG_CHG_L04_B_CornerEx_01_N1.SM_BLDG_CHG_L04_B_CornerEx_01_N1"
+   },
+   "top": [
+    {
+     "level": "5",
+     "walls": [
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L5_B/Mesh/SM_BLDG_CHG_L05_B_Wall_03_N1.SM_BLDG_CHG_L05_B_Wall_03_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L5_B/Mesh/SM_BLDG_CHG_L05_B_Wall_04_N1.SM_BLDG_CHG_L05_B_Wall_04_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L5_B/Mesh/SM_BLDG_CHG_L05_B_Wall_05_N1.SM_BLDG_CHG_L05_B_Wall_05_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L5_B/Mesh/SM_BLDG_CHG_L05_B_Wall_06_N1.SM_BLDG_CHG_L05_B_Wall_06_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L5_B/Mesh/SM_BLDG_CHG_L05_B_Wall_07_N1.SM_BLDG_CHG_L05_B_Wall_07_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L5_B/Mesh/SM_BLDG_CHG_L05_B_Wall_08_N1.SM_BLDG_CHG_L05_B_Wall_08_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/G/Kit_Bldg_CHG_L5_B/Mesh/SM_BLDG_CHG_L05_B_CornerEx_01_N1.SM_BLDG_CHG_L05_B_CornerEx_01_N1"
+    },
+    {
+     "level": "6",
+     "walls": [
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L6_B/Mesh/SM_BLDG_CHG_L06_B_Wall_03_N1.SM_BLDG_CHG_L06_B_Wall_03_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L6_B/Mesh/SM_BLDG_CHG_L06_B_Wall_04_N1.SM_BLDG_CHG_L06_B_Wall_04_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L6_B/Mesh/SM_BLDG_CHG_L06_B_Wall_06_N1.SM_BLDG_CHG_L06_B_Wall_06_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L6_B/Mesh/SM_BLDG_CHG_L06_B_Wall_08_N1.SM_BLDG_CHG_L06_B_Wall_08_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L6_B/Mesh/SM_BLDG_CHG_L06_B_Wall_09_N1.SM_BLDG_CHG_L06_B_Wall_09_N1",
+      "/Game/Building/CH/G/Kit_Bldg_CHG_L6_C/Mesh/SM_BLDG_CHG_L06_C_Wall_01_N1.SM_BLDG_CHG_L06_C_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/G/Kit_Bldg_CHG_L6_B/Mesh/SM_BLDG_CHG_L06_B_CornerEx_01_N1.SM_BLDG_CHG_L06_B_CornerEx_01_N1"
+    }
+   ]
+  },
+  {
+   "name": "CHH",
+   "use": [
+    "tower",
+    "office"
+   ],
+   "bottom": [
+    {
+     "level": "1",
+     "walls": [
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L1_A/Mesh/SM_BLDG_CHH_L01_A_Wall_01_N1.SM_BLDG_CHH_L01_A_Wall_01_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L1_A/Mesh/SM_BLDG_CHH_L01_A_Wall_02_N1.SM_BLDG_CHH_L01_A_Wall_02_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L1_A/Mesh/SM_BLDG_CHH_L01_A_Wall_03_N1.SM_BLDG_CHH_L01_A_Wall_03_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L1_A/Mesh/SM_BLDG_CHH_L01_A_Wall_04_N1.SM_BLDG_CHH_L01_A_Wall_04_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/H/Kit_Bldg_CHH_L1_A/Mesh/SM_BLDG_CHH_L01_A_CornerEx_01_N1.SM_BLDG_CHH_L01_A_CornerEx_01_N1"
+    },
+    {
+     "level": "2",
+     "walls": [
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L2_A/Mesh/SM_BLDG_CHH_L02_A_Wall_01_N1.SM_BLDG_CHH_L02_A_Wall_01_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L2_A/Mesh/SM_BLDG_CHH_L02_A_Wall_02_N1.SM_BLDG_CHH_L02_A_Wall_02_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L2_A/Mesh/SM_BLDG_CHH_L02_A_Wall_04_N1.SM_BLDG_CHH_L02_A_Wall_04_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/H/Kit_Bldg_CHH_L2_A/Mesh/SM_BLDG_CHH_L02_A_CornerEx_01_N1.SM_BLDG_CHH_L02_A_CornerEx_01_N1"
+    },
+    {
+     "level": "3",
+     "walls": [
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L3_A/Mesh/SM_BLDG_CHH_L03_A_Wall_01_N1.SM_BLDG_CHH_L03_A_Wall_01_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L3_A/Mesh/SM_BLDG_CHH_L03_A_Wall_02_N1.SM_BLDG_CHH_L03_A_Wall_02_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L3_A/Mesh/SM_BLDG_CHH_L03_A_Wall_04_N1.SM_BLDG_CHH_L03_A_Wall_04_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/H/Kit_Bldg_CHH_L3_A/Mesh/SM_BLDG_CHH_L03_A_CornerEx_01_N1.SM_BLDG_CHH_L03_A_CornerEx_01_N1"
+    }
+   ],
+   "repeat": {
+    "level": "4",
+    "walls": [
+     "/Game/Building/CH/H/Kit_Bldg_CHH_L4_A/Mesh/SM_BLDG_CHH_L04_A_Wall_01_N1.SM_BLDG_CHH_L04_A_Wall_01_N1",
+     "/Game/Building/CH/H/Kit_Bldg_CHH_L4_A/Mesh/SM_BLDG_CHH_L04_A_Wall_02_N1.SM_BLDG_CHH_L04_A_Wall_02_N1",
+     "/Game/Building/CH/H/Kit_Bldg_CHH_L4_A/Mesh/SM_BLDG_CHH_L04_A_Wall_04_N1.SM_BLDG_CHH_L04_A_Wall_04_N1",
+     "/Game/Building/CH/H/Kit_Bldg_CHH_L6_A/Mesh/Mesh/SM_BLDG_CHH_L04_A_Wall_02_N1.SM_BLDG_CHH_L04_A_Wall_02_N1"
+    ],
+    "entrances": [],
+    "corner": "/Game/Building/CH/H/Kit_Bldg_CHH_L4_A/Mesh/SM_BLDG_CHH_L04_A_CornerEx_01_N1.SM_BLDG_CHH_L04_A_CornerEx_01_N1"
+   },
+   "top": [
+    {
+     "level": "5",
+     "walls": [
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L5_A/Mesh/SM_BLDG_CHH_L05_A_Wall_01_N1.SM_BLDG_CHH_L05_A_Wall_01_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L5_A/Mesh/SM_BLDG_CHH_L05_A_Wall_02_N1.SM_BLDG_CHH_L05_A_Wall_02_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L5_A/Mesh/SM_BLDG_CHH_L05_A_Wall_03_N1.SM_BLDG_CHH_L05_A_Wall_03_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L5_A/Mesh/SM_BLDG_CHH_L05_A_Wall_04_N1.SM_BLDG_CHH_L05_A_Wall_04_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L5_A/Mesh/SM_BLDG_CHH_L05_A_Wall_05_N1.SM_BLDG_CHH_L05_A_Wall_05_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L5_A/Mesh/SM_BLDG_CHH_L05_A_Wall_06_N1.SM_BLDG_CHH_L05_A_Wall_06_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/H/Kit_Bldg_CHH_L5_A/Mesh/SM_BLDG_CHH_L05_A_CornerEx_01_N1.SM_BLDG_CHH_L05_A_CornerEx_01_N1"
+    },
+    {
+     "level": "6",
+     "walls": [
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L6_A/Mesh/SM_BLDG_CHH_L06_A_Wall_01_N1.SM_BLDG_CHH_L06_A_Wall_01_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L6_A/Mesh/SM_BLDG_CHH_L06_A_Wall_02_N1.SM_BLDG_CHH_L06_A_Wall_02_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L6_A/Mesh/SM_BLDG_CHH_L06_A_Wall_03_N1.SM_BLDG_CHH_L06_A_Wall_03_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L6_A/Mesh/SM_BLDG_CHH_L06_A_Wall_04_N1.SM_BLDG_CHH_L06_A_Wall_04_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L6_A/Mesh/SM_BLDG_CHH_L06_A_Wall_05_N1.SM_BLDG_CHH_L06_A_Wall_05_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L6_A/Mesh/SM_BLDG_CHH_L06_A_Wall_06_N1.SM_BLDG_CHH_L06_A_Wall_06_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/H/Kit_Bldg_CHH_L6_A/Mesh/SM_BLDG_CHH_L06_A_CornerEx_01_N1.SM_BLDG_CHH_L06_A_CornerEx_01_N1"
+    },
+    {
+     "level": "7",
+     "walls": [
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L7_A/Mesh/SM_BLDG_CHH_L07_A_Wall_01_N1.SM_BLDG_CHH_L07_A_Wall_01_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L7_A/Mesh/SM_BLDG_CHH_L07_A_Wall_02_N1.SM_BLDG_CHH_L07_A_Wall_02_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L7_A/Mesh/SM_BLDG_CHH_L07_A_Wall_05_N1.SM_BLDG_CHH_L07_A_Wall_05_N1",
+      "/Game/Building/CH/H/Kit_Bldg_CHH_L7_A/Mesh/SM_BLDG_CHH_L07_A_Wall_06_N1.SM_BLDG_CHH_L07_A_Wall_06_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/H/Kit_Bldg_CHH_L7_A/Mesh/SM_BLDG_CHH_L07_A_CornerEx_01_N1.SM_BLDG_CHH_L07_A_CornerEx_01_N1"
+    }
+   ]
+  },
+  {
+   "name": "CHI",
+   "use": [
+    "office",
+    "midrise"
+   ],
+   "bottom": [
+    {
+     "level": "1",
+     "walls": [
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L1_A/Mesh/SM_BLDG_CHI_L1_A_Wall_01_N1.SM_BLDG_CHI_L1_A_Wall_01_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L1_A/Mesh/SM_BLDG_CHI_L1_A_Wall_02_N1.SM_BLDG_CHI_L1_A_Wall_02_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L1_A/Mesh/SM_BLDG_CHI_L1_A_Wall_03_N1.SM_BLDG_CHI_L1_A_Wall_03_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L1_A/Mesh/SM_BLDG_CHI_L1_A_Wall_04_N1.SM_BLDG_CHI_L1_A_Wall_04_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L1_A/Mesh/SM_BLDG_CHI_L1_A_Wall_05_N1.SM_BLDG_CHI_L1_A_Wall_05_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L1_A/Mesh/SM_BLDG_CHI_L1_A_Wall_06_N1.SM_BLDG_CHI_L1_A_Wall_06_N1"
+     ],
+     "entrances": [
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L1_A/Mesh/SM_BLDG_CHI_L1_A_Entrance_01_N1.SM_BLDG_CHI_L1_A_Entrance_01_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L1_A/Mesh/SM_BLDG_CHI_L1_A_Entrance_02_N1.SM_BLDG_CHI_L1_A_Entrance_02_N1"
+     ],
+     "corner": "/Game/Building/CH/I/Kit_Bldg_CHI_L1_A/Mesh/SM_BLDG_CHI_L1_A_CornerEx_01_N1.SM_BLDG_CHI_L1_A_CornerEx_01_N1"
+    },
+    {
+     "level": "2",
+     "walls": [
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L2_A/Mesh/SM_BLDG_CHI_L2_A_Wall_01_N1.SM_BLDG_CHI_L2_A_Wall_01_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L2_A/Mesh/SM_BLDG_CHI_L2_A_Wall_02_N1.SM_BLDG_CHI_L2_A_Wall_02_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L2_A/Mesh/SM_BLDG_CHI_L2_A_Wall_04_N1.SM_BLDG_CHI_L2_A_Wall_04_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L2_A/Mesh/SM_BLDG_CHI_L2_A_Wall_06_N1.SM_BLDG_CHI_L2_A_Wall_06_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L2_A/Mesh/SM_BLDG_CHI_L2_A_Wall_07_N1.SM_BLDG_CHI_L2_A_Wall_07_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L2_A/Mesh/SM_BLDG_CHI_L2_A_Wall_08_N1.SM_BLDG_CHI_L2_A_Wall_08_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/I/Kit_Bldg_CHI_L2_A/Mesh/SM_BLDG_CHI_L2_A_CornerEx_01_N1.SM_BLDG_CHI_L2_A_CornerEx_01_N1"
+    },
+    {
+     "level": "3",
+     "walls": [
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L3_A/Mesh/SM_BLDG_CHI_L3_A_Wall_01_N1.SM_BLDG_CHI_L3_A_Wall_01_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L3_A/Mesh/SM_BLDG_CHI_L3_A_Wall_04_N1.SM_BLDG_CHI_L3_A_Wall_04_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L3_A/Mesh/SM_BLDG_CHI_L3_A_Wall_07_N1.SM_BLDG_CHI_L3_A_Wall_07_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L3_B/Mesh/SM_BLDG_CHI_L3_B_Wall_01_N1.SM_BLDG_CHI_L3_B_Wall_01_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L3_B/Mesh/SM_BLDG_CHI_L3_B_Wall_02_N1.SM_BLDG_CHI_L3_B_Wall_02_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/I/Kit_Bldg_CHI_L3_A/Mesh/SM_BLDG_CHI_L3_A_CornerEx_01_N1.SM_BLDG_CHI_L3_A_CornerEx_01_N1"
+    },
+    {
+     "level": "4",
+     "walls": [
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L4_A/Mesh/SM_BLDG_CHI_L4_A_Wall_01_N1.SM_BLDG_CHI_L4_A_Wall_01_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L4_A/Mesh/SM_BLDG_CHI_L4_A_Wall_04_N1.SM_BLDG_CHI_L4_A_Wall_04_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L4_A/Mesh/SM_BLDG_CHI_L4_A_Wall_06_N1.SM_BLDG_CHI_L4_A_Wall_06_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L4_A/Mesh/SM_BLDG_CHI_L4_A_Wall_07_N1.SM_BLDG_CHI_L4_A_Wall_07_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L4_A/Mesh/SM_BLDG_CHI_L4_A_Wall_08_N1.SM_BLDG_CHI_L4_A_Wall_08_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L4_A/Mesh/SM_BLDG_CHI_L4_A_Wall_09_N1.SM_BLDG_CHI_L4_A_Wall_09_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/I/Kit_Bldg_CHI_L4_A/Mesh/SM_BLDG_CHI_L4_A_CornerEx_01_N1.SM_BLDG_CHI_L4_A_CornerEx_01_N1"
+    }
+   ],
+   "repeat": {
+    "level": "5",
+    "walls": [
+     "/Game/Building/CH/I/Kit_Bldg_CHI_L5_A/Mesh/SM_BLDG_CHI_L5_A_Wall_01_N1.SM_BLDG_CHI_L5_A_Wall_01_N1",
+     "/Game/Building/CH/I/Kit_Bldg_CHI_L5_A/Mesh/SM_BLDG_CHI_L5_A_Wall_04_N1.SM_BLDG_CHI_L5_A_Wall_04_N1",
+     "/Game/Building/CH/I/Kit_Bldg_CHI_L5_A/Mesh/SM_BLDG_CHI_L5_A_Wall_06_N1.SM_BLDG_CHI_L5_A_Wall_06_N1",
+     "/Game/Building/CH/I/Kit_Bldg_CHI_L5_A/Mesh/SM_BLDG_CHI_L5_A_Wall_07_N1.SM_BLDG_CHI_L5_A_Wall_07_N1",
+     "/Game/Building/CH/I/Kit_Bldg_CHI_L5_A/Mesh/SM_BLDG_CHI_L5_A_Wall_08_N1.SM_BLDG_CHI_L5_A_Wall_08_N1",
+     "/Game/Building/CH/I/Kit_Bldg_CHI_L5_A/Mesh/SM_BLDG_CHI_L5_A_Wall_09_N1.SM_BLDG_CHI_L5_A_Wall_09_N1"
+    ],
+    "entrances": [],
+    "corner": "/Game/Building/CH/I/Kit_Bldg_CHI_L5_A/Mesh/SM_BLDG_CHI_L5_A_CornerEx_01_N1.SM_BLDG_CHI_L5_A_CornerEx_01_N1"
+   },
+   "top": [
+    {
+     "level": "6",
+     "walls": [
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L6_A/Mesh/SM_BLDG_CHI_L6_A_Wall_01_N1.SM_BLDG_CHI_L6_A_Wall_01_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L6_A/Mesh/SM_BLDG_CHI_L6_A_Wall_04_N1.SM_BLDG_CHI_L6_A_Wall_04_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L6_A/Mesh/SM_BLDG_CHI_L6_A_Wall_06_N1.SM_BLDG_CHI_L6_A_Wall_06_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L6_A/Mesh/SM_BLDG_CHI_L6_A_Wall_07_N1.SM_BLDG_CHI_L6_A_Wall_07_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L6_A/Mesh/SM_BLDG_CHI_L6_A_Wall_08_N1.SM_BLDG_CHI_L6_A_Wall_08_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L6_A/Mesh/SM_BLDG_CHI_L6_A_Wall_09_N1.SM_BLDG_CHI_L6_A_Wall_09_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/I/Kit_Bldg_CHI_L6_A/Mesh/SM_BLDG_CHI_L6_A_CornerEx_01_N1.SM_BLDG_CHI_L6_A_CornerEx_01_N1"
+    },
+    {
+     "level": "7",
+     "walls": [
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L7_A/Mesh/SM_BLDG_CHI_L7_A_Wall_01_N1.SM_BLDG_CHI_L7_A_Wall_01_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L7_A/Mesh/SM_BLDG_CHI_L7_A_Wall_04_N1.SM_BLDG_CHI_L7_A_Wall_04_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L7_A/Mesh/SM_BLDG_CHI_L7_A_Wall_06_N1.SM_BLDG_CHI_L7_A_Wall_06_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L7_A/Mesh/SM_BLDG_CHI_L7_A_Wall_07_N1.SM_BLDG_CHI_L7_A_Wall_07_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L7_A/Mesh/SM_BLDG_CHI_L7_A_Wall_08_N1.SM_BLDG_CHI_L7_A_Wall_08_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L7_A/Mesh/SM_BLDG_CHI_L7_A_Wall_09_N1.SM_BLDG_CHI_L7_A_Wall_09_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/I/Kit_Bldg_CHI_L7_A/Mesh/SM_BLDG_CHI_L7_A_CornerEx_01_N1.SM_BLDG_CHI_L7_A_CornerEx_01_N1"
+    },
+    {
+     "level": "8",
+     "walls": [
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L8_A/Mesh/SM_BLDG_CHI_L8_A_Wall_01_N1.SM_BLDG_CHI_L8_A_Wall_01_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L8_A/Mesh/SM_BLDG_CHI_L8_A_Wall_04_N1.SM_BLDG_CHI_L8_A_Wall_04_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L8_A/Mesh/SM_BLDG_CHI_L8_A_Wall_06_N1.SM_BLDG_CHI_L8_A_Wall_06_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L8_A/Mesh/SM_BLDG_CHI_L8_A_Wall_07_N1.SM_BLDG_CHI_L8_A_Wall_07_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L8_A/Mesh/SM_BLDG_CHI_L8_A_Wall_08_N1.SM_BLDG_CHI_L8_A_Wall_08_N1",
+      "/Game/Building/CH/I/Kit_Bldg_CHI_L8_A/Mesh/SM_BLDG_CHI_L8_A_Wall_09_N1.SM_BLDG_CHI_L8_A_Wall_09_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/CH/I/Kit_Bldg_CHI_L8_A/Mesh/SM_BLDG_CHI_L8_A_CornerEx_01_N1.SM_BLDG_CHI_L8_A_CornerEx_01_N1"
+    }
+   ]
+  },
+  {
+   "name": "NYA",
+   "use": [
+    "deco",
+    "apartment"
+   ],
+   "bottom": [
+    {
+     "level": "1",
+     "walls": [
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L1_A/Mesh/SM_BLDG_NYA_L1_A_Wall_02_N1.SM_BLDG_NYA_L1_A_Wall_02_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L1_A/Mesh/SM_BLDG_NYA_L1_A_Wall_07_N1.SM_BLDG_NYA_L1_A_Wall_07_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L1_B/Mesh/SM_BLDG_NYA_L1_B_Wall_04_N1.SM_BLDG_NYA_L1_B_Wall_04_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L1_B/Mesh/SM_BLDG_NYA_L1_B_Wall_05_N1.SM_BLDG_NYA_L1_B_Wall_05_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L1_B/Mesh/SM_BLDG_NYA_L1_B_Wall_07_N1.SM_BLDG_NYA_L1_B_Wall_07_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L1_B/Mesh/SM_BLDG_NYA_L1_B_Wall_08_N1.SM_BLDG_NYA_L1_B_Wall_08_N1"
+     ],
+     "entrances": [
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L1_A/Mesh/SM_BLDG_NYA_L1_A_Entrance_01_N1.SM_BLDG_NYA_L1_A_Entrance_01_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L1_A/Mesh/SM_BLDG_NYA_L1_A_Entrance_02_N1.SM_BLDG_NYA_L1_A_Entrance_02_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L1_A/Mesh/SM_BLDG_NYA_L1_A_Entrance_03_N1.SM_BLDG_NYA_L1_A_Entrance_03_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L1_A/Mesh/SM_BLDG_NYA_L1_A_Entrance_04_N1.SM_BLDG_NYA_L1_A_Entrance_04_N1"
+     ],
+     "corner": "/Game/Building/NY/A/Kit_Bldg_NYA_L1_A/Mesh/SM_BLDG_NYA_L1_A_CornerEx_01_N1.SM_BLDG_NYA_L1_A_CornerEx_01_N1"
+    },
+    {
+     "level": "2",
+     "walls": [
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L2_A/Mesh/SM_BLDG_NYA_L2_A_Wall_01_N1.SM_BLDG_NYA_L2_A_Wall_01_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L2_A/Mesh/SM_BLDG_NYA_L2_A_Wall_02_N1.SM_BLDG_NYA_L2_A_Wall_02_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L2_A/Mesh/SM_BLDG_NYA_L2_A_Wall_03_N1.SM_BLDG_NYA_L2_A_Wall_03_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L2_A/Mesh/SM_BLDG_NYA_L2_A_Wall_04_N1.SM_BLDG_NYA_L2_A_Wall_04_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L2_A/Mesh/SM_BLDG_NYA_L2_A_Wall_05_N1.SM_BLDG_NYA_L2_A_Wall_05_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L2_A/Mesh/SM_BLDG_NYA_L2_A_Wall_07_N1.SM_BLDG_NYA_L2_A_Wall_07_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/A/Kit_Bldg_NYA_L2_A/Mesh/SM_BLDG_NYA_L2_A_CornerEx_01_N1.SM_BLDG_NYA_L2_A_CornerEx_01_N1"
+    },
+    {
+     "level": "3",
+     "walls": [
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L3_A/Mesh/SM_BLDG_NYA_L3_A_Wall_01_N1.SM_BLDG_NYA_L3_A_Wall_01_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L3_A/Mesh/SM_BLDG_NYA_L3_A_Wall_02_N1.SM_BLDG_NYA_L3_A_Wall_02_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L3_A/Mesh/SM_BLDG_NYA_L3_A_Wall_03_N1.SM_BLDG_NYA_L3_A_Wall_03_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L3_A/Mesh/SM_BLDG_NYA_L3_A_Wall_04_N1.SM_BLDG_NYA_L3_A_Wall_04_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L3_A/Mesh/SM_BLDG_NYA_L3_A_Wall_05_N1.SM_BLDG_NYA_L3_A_Wall_05_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L3_A/Mesh/SM_BLDG_NYA_L3_A_Wall_07_N1.SM_BLDG_NYA_L3_A_Wall_07_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/A/Kit_Bldg_NYA_L3_A/Mesh/SM_BLDG_NYA_L3_A_CornerEx_01_N1.SM_BLDG_NYA_L3_A_CornerEx_01_N1"
+    }
+   ],
+   "repeat": {
+    "level": "4",
+    "walls": [
+     "/Game/Building/NY/A/Kit_Bldg_NYA_L4_A/Mesh/SM_BLDG_NYA_L4_A_Wall_01_N1.SM_BLDG_NYA_L4_A_Wall_01_N1",
+     "/Game/Building/NY/A/Kit_Bldg_NYA_L4_A/Mesh/SM_BLDG_NYA_L4_A_Wall_02_N1.SM_BLDG_NYA_L4_A_Wall_02_N1",
+     "/Game/Building/NY/A/Kit_Bldg_NYA_L4_A/Mesh/SM_BLDG_NYA_L4_A_Wall_03_N1.SM_BLDG_NYA_L4_A_Wall_03_N1",
+     "/Game/Building/NY/A/Kit_Bldg_NYA_L4_A/Mesh/SM_BLDG_NYA_L4_A_Wall_04_N1.SM_BLDG_NYA_L4_A_Wall_04_N1",
+     "/Game/Building/NY/A/Kit_Bldg_NYA_L4_A/Mesh/SM_BLDG_NYA_L4_A_Wall_05_N1.SM_BLDG_NYA_L4_A_Wall_05_N1",
+     "/Game/Building/NY/A/Kit_Bldg_NYA_L4_A/Mesh/SM_BLDG_NYA_L4_A_Wall_07_N1.SM_BLDG_NYA_L4_A_Wall_07_N1"
+    ],
+    "entrances": [],
+    "corner": "/Game/Building/NY/A/Kit_Bldg_NYA_L4_A/Mesh/SM_BLDG_NYA_L4_A_CornerEx_01_N1.SM_BLDG_NYA_L4_A_CornerEx_01_N1"
+   },
+   "top": [
+    {
+     "level": "5",
+     "walls": [
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L5_A/Mesh/SM_BLDG_NYA_L5_A_Wall_01_N1.SM_BLDG_NYA_L5_A_Wall_01_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L5_A/Mesh/SM_BLDG_NYA_L5_A_Wall_02_N1.SM_BLDG_NYA_L5_A_Wall_02_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L5_A/Mesh/SM_BLDG_NYA_L5_A_Wall_03_N1.SM_BLDG_NYA_L5_A_Wall_03_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L5_A/Mesh/SM_BLDG_NYA_L5_A_Wall_04_N1.SM_BLDG_NYA_L5_A_Wall_04_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L5_A/Mesh/SM_BLDG_NYA_L5_A_Wall_05_N1.SM_BLDG_NYA_L5_A_Wall_05_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L5_A/Mesh/SM_BLDG_NYA_L5_A_Wall_07_N1.SM_BLDG_NYA_L5_A_Wall_07_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/A/Kit_Bldg_NYA_L5_A/Mesh/SM_BLDG_NYA_L5_A_CornerEx_01_N1.SM_BLDG_NYA_L5_A_CornerEx_01_N1"
+    },
+    {
+     "level": "6",
+     "walls": [
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L6_B/Mesh/SM_BLDG_NYA_L6_B_Wall_01_N1.SM_BLDG_NYA_L6_B_Wall_01_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L6_B/Mesh/SM_BLDG_NYA_L6_B_Wall_02_N1.SM_BLDG_NYA_L6_B_Wall_02_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L6_B/Mesh/SM_BLDG_NYA_L6_B_Wall_03_N1.SM_BLDG_NYA_L6_B_Wall_03_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L6_B/Mesh/SM_BLDG_NYA_L6_B_Wall_04_N1.SM_BLDG_NYA_L6_B_Wall_04_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L6_B/Mesh/SM_BLDG_NYA_L6_B_Wall_06_N1.SM_BLDG_NYA_L6_B_Wall_06_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L6_B/Mesh/SM_BLDG_NYA_L6_B_Wall_08_N1.SM_BLDG_NYA_L6_B_Wall_08_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/A/Kit_Bldg_NYA_L6_B/Mesh/SM_BLDG_NYA_L6_B_CornerEx_01_N1.SM_BLDG_NYA_L6_B_CornerEx_01_N1"
+    },
+    {
+     "level": "7",
+     "walls": [
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L7_F/Mesh/SM_BLDG_NYA_L7_F_Wall_01_N1.SM_BLDG_NYA_L7_F_Wall_01_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L7_F/Mesh/SM_BLDG_NYA_L7_F_Wall_02_N1.SM_BLDG_NYA_L7_F_Wall_02_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L7_F/Mesh/SM_BLDG_NYA_L7_F_Wall_03_N1.SM_BLDG_NYA_L7_F_Wall_03_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L7_F/Mesh/SM_BLDG_NYA_L7_F_Wall_04_N1.SM_BLDG_NYA_L7_F_Wall_04_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L7_F/Mesh/SM_BLDG_NYA_L7_F_Wall_05_N1.SM_BLDG_NYA_L7_F_Wall_05_N1",
+      "/Game/Building/NY/A/Kit_Bldg_NYA_L7_F/Mesh/SM_BLDG_NYA_L7_F_Wall_06_N1.SM_BLDG_NYA_L7_F_Wall_06_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/A/Kit_Bldg_NYA_L7_F/Mesh/SM_BLDG_NYA_L7_F_CornerEx_04_N1.SM_BLDG_NYA_L7_F_CornerEx_04_N1"
+    }
+   ]
+  },
+  {
+   "name": "NYG",
+   "use": [
+    "tower",
+    "office"
+   ],
+   "bottom": [
+    {
+     "level": "1",
+     "walls": [
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L1_A/Mesh/SM_BLDG_NYG_L01_A_Wall_01_N1.SM_BLDG_NYG_L01_A_Wall_01_N1",
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L1_A/Mesh/SM_BLDG_NYG_L01_A_Wall_03_N1.SM_BLDG_NYG_L01_A_Wall_03_N1",
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L1_A/Mesh/SM_BLDG_NYG_L01_A_Wall_04_N1.SM_BLDG_NYG_L01_A_Wall_04_N1"
+     ],
+     "entrances": [
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L1_A/Mesh/SM_BLDG_NYG_L01_A_Entrance_01_N1.SM_BLDG_NYG_L01_A_Entrance_01_N1"
+     ],
+     "corner": "/Game/Building/NY/G/Kit_Bldg_NYG_L1_A/Mesh/SM_BLDG_NYG_L01_A_CornerEx_01_N1.SM_BLDG_NYG_L01_A_CornerEx_01_N1"
+    },
+    {
+     "level": "2",
+     "walls": [
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L2_A/Mesh/SM_BLDG_NYG_L02_A_Wall_02_N1.SM_BLDG_NYG_L02_A_Wall_02_N1",
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L2_A/Mesh/SM_BLDG_NYG_L02_A_Wall_04_N1.SM_BLDG_NYG_L02_A_Wall_04_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/G/Kit_Bldg_NYG_L2_A/Mesh/SM_BLDG_NYG_L02_A_CornerEx_01_N1.SM_BLDG_NYG_L02_A_CornerEx_01_N1"
+    },
+    {
+     "level": "3",
+     "walls": [
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L3_A/Mesh/SM_BLDG_NYG_L03_A_Wall_02_N1.SM_BLDG_NYG_L03_A_Wall_02_N1",
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L3_A/Mesh/SM_BLDG_NYG_L03_A_Wall_04_N1.SM_BLDG_NYG_L03_A_Wall_04_N1",
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L3_A/Mesh/SM_BLDG_NYG_L03_A_Wall_06_N1.SM_BLDG_NYG_L03_A_Wall_06_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/G/Kit_Bldg_NYG_L3_A/Mesh/SM_BLDG_NYG_L03_A_CornerEx_01_N1.SM_BLDG_NYG_L03_A_CornerEx_01_N1"
+    }
+   ],
+   "repeat": {
+    "level": "4",
+    "walls": [
+     "/Game/Building/NY/G/Kit_Bldg_NYG_L4_A/Mesh/SM_BLDG_NYG_L04_A_Wall_02_N1.SM_BLDG_NYG_L04_A_Wall_02_N1",
+     "/Game/Building/NY/G/Kit_Bldg_NYG_L4_A/Mesh/SM_BLDG_NYG_L04_A_Wall_04_N1.SM_BLDG_NYG_L04_A_Wall_04_N1",
+     "/Game/Building/NY/G/Kit_Bldg_NYG_L4_A/Mesh/SM_BLDG_NYG_L04_A_Wall_06_N1.SM_BLDG_NYG_L04_A_Wall_06_N1"
+    ],
+    "entrances": [],
+    "corner": "/Game/Building/NY/G/Kit_Bldg_NYG_L4_A/Mesh/SM_BLDG_NYG_L04_A_CornerEx_01_N1.SM_BLDG_NYG_L04_A_CornerEx_01_N1"
+   },
+   "top": [
+    {
+     "level": "5",
+     "walls": [
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L5_A/Mesh/SM_BLDG_NYG_L05_A_Wall_02_N1.SM_BLDG_NYG_L05_A_Wall_02_N1",
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L5_A/Mesh/SM_BLDG_NYG_L05_A_Wall_04_N1.SM_BLDG_NYG_L05_A_Wall_04_N1",
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L5_A/Mesh/SM_BLDG_NYG_L05_A_Wall_06_N1.SM_BLDG_NYG_L05_A_Wall_06_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/G/Kit_Bldg_NYG_L5_A/Mesh/SM_BLDG_NYG_L05_A_CornerEx_01_N1.SM_BLDG_NYG_L05_A_CornerEx_01_N1"
+    },
+    {
+     "level": "6",
+     "walls": [
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L6_A/Mesh/SM_BLDG_NYG_L06_A_Wall_02_N1.SM_BLDG_NYG_L06_A_Wall_02_N1",
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L6_A/Mesh/SM_BLDG_NYG_L06_A_Wall_03_N1.SM_BLDG_NYG_L06_A_Wall_03_N1",
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L6_A/Mesh/SM_BLDG_NYG_L06_A_Wall_04_N1.SM_BLDG_NYG_L06_A_Wall_04_N1",
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L6_A/Mesh/SM_BLDG_NYG_L06_A_Wall_06_N1.SM_BLDG_NYG_L06_A_Wall_06_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/G/Kit_Bldg_NYG_L6_A/Mesh/SM_BLDG_NYG_L06_A_CornerEx_01_N1.SM_BLDG_NYG_L06_A_CornerEx_01_N1"
+    },
+    {
+     "level": "7",
+     "walls": [
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L7_A/Mesh/SM_BLDG_NYG_L07_A_Wall_02_N1.SM_BLDG_NYG_L07_A_Wall_02_N1",
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L7_A/Mesh/SM_BLDG_NYG_L07_A_Wall_03_N1.SM_BLDG_NYG_L07_A_Wall_03_N1",
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L7_A/Mesh/SM_BLDG_NYG_L07_A_Wall_04_N1.SM_BLDG_NYG_L07_A_Wall_04_N1",
+      "/Game/Building/NY/G/Kit_Bldg_NYG_L7_A/Mesh/SM_BLDG_NYG_L07_A_Wall_06_N1.SM_BLDG_NYG_L07_A_Wall_06_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/G/Kit_Bldg_NYG_L7_A/Mesh/SM_BLDG_NYG_L07_A_CornerEx_01_N1.SM_BLDG_NYG_L07_A_CornerEx_01_N1"
+    }
+   ]
+  },
+  {
+   "name": "NYH",
+   "use": [
+    "apartment",
+    "midrise",
+    "deco"
+   ],
+   "bottom": [
+    {
+     "level": "1",
+     "walls": [
+      "/Game/Building/NY/H/Kit_Bldg_NYH_L1_A/Mesh/SM_BLDG_NYH_L1_A_Wall_01_N1.SM_BLDG_NYH_L1_A_Wall_01_N1",
+      "/Game/Building/NY/H/Kit_Bldg_NYH_L1_A/Mesh/SM_BLDG_NYH_L1_A_Wall_02_N1.SM_BLDG_NYH_L1_A_Wall_02_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/H/Kit_Bldg_NYH_L1_A/Mesh/SM_BLDG_NYH_L1_A_CornerEx_01_N1.SM_BLDG_NYH_L1_A_CornerEx_01_N1"
+    },
+    {
+     "level": "2",
+     "walls": [
+      "/Game/Building/NY/H/Kit_Bldg_NYH_L2_A/Mesh/SM_BLDG_NYH_L2_A_Wall_01_N1.SM_BLDG_NYH_L2_A_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/H/Kit_Bldg_NYH_L2_A/Mesh/SM_BLDG_NYH_L2_A_CornerEx_01_N1.SM_BLDG_NYH_L2_A_CornerEx_01_N1"
+    },
+    {
+     "level": "3",
+     "walls": [
+      "/Game/Building/NY/H/Kit_Bldg_NYH_L3_A/Mesh/SM_BLDG_NYH_L3_A_Wall_01_N1.SM_BLDG_NYH_L3_A_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/H/Kit_Bldg_NYH_L3_A/Mesh/SM_BLDG_NYH_L3_A_CornerEx_01_N1.SM_BLDG_NYH_L3_A_CornerEx_01_N1"
+    },
+    {
+     "level": "4",
+     "walls": [
+      "/Game/Building/NY/H/Kit_Bldg_NYH_L4_A/Mesh/SM_BLDG_NYH_L4_A_Wall_01_N1.SM_BLDG_NYH_L4_A_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/H/Kit_Bldg_NYH_L4_A/Mesh/SM_BLDG_NYH_L4_A_CornerEx_01_N1.SM_BLDG_NYH_L4_A_CornerEx_01_N1"
+    }
+   ],
+   "repeat": {
+    "level": "5",
+    "walls": [
+     "/Game/Building/NY/H/Kit_Bldg_NYH_L5_A/Mesh/SM_BLDG_NYH_L5_A_Wall_01_N1.SM_BLDG_NYH_L5_A_Wall_01_N1"
+    ],
+    "entrances": [],
+    "corner": "/Game/Building/NY/H/Kit_Bldg_NYH_L5_A/Mesh/SM_BLDG_NYH_L5_A_CornerEx_01_N1.SM_BLDG_NYH_L5_A_CornerEx_01_N1"
+   },
+   "top": [
+    {
+     "level": "8",
+     "walls": [
+      "/Game/Building/NY/H/Kit_Bldg_NYH_L8_A/Mesh/SM_BLDG_NYH_L8_A_Wall_01_N1.SM_BLDG_NYH_L8_A_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/H/Kit_Bldg_NYH_L8_A/Mesh/SM_BLDG_NYH_L8_A_CornerEx_01_N1.SM_BLDG_NYH_L8_A_CornerEx_01_N1"
+    },
+    {
+     "level": "9",
+     "walls": [
+      "/Game/Building/NY/H/Kit_Bldg_NYH_L9_A/Mesh/SM_BLDG_NYH_L9_A_Wall_01_N1.SM_BLDG_NYH_L9_A_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/H/Kit_Bldg_NYH_L9_A/Mesh/SM_BLDG_NYH_L9_A_CornerEx_01_N1.SM_BLDG_NYH_L9_A_CornerEx_01_N1"
+    },
+    {
+     "level": "10",
+     "walls": [
+      "/Game/Building/NY/H/Kit_Bldg_NYH_L10_A/Mesh/SM_BLDG_NYH_L10_A_Wall_01_N1.SM_BLDG_NYH_L10_A_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/NY/H/Kit_Bldg_NYH_L10_A/Mesh/SM_BLDG_NYH_L10_A_CornerEx_01_N1.SM_BLDG_NYH_L10_A_CornerEx_01_N1"
+    }
+   ]
+  },
+  {
+   "name": "SFA",
+   "use": [
+    "midrise",
+    "condo"
+   ],
+   "bottom": [
+    {
+     "level": "1",
+     "walls": [
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L1_A/Mesh/SM_BLDG_SFA_L1_A_Wall_01_N1.SM_BLDG_SFA_L1_A_Wall_01_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L1_A/Mesh/SM_BLDG_SFA_L1_A_Wall_02_N1.SM_BLDG_SFA_L1_A_Wall_02_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L1_A/Mesh/SM_BLDG_SFA_L1_A_Wall_03_N1.SM_BLDG_SFA_L1_A_Wall_03_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L1_A/Mesh/SM_BLDG_SFA_L1_A_Wall_04_N1.SM_BLDG_SFA_L1_A_Wall_04_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L1_A/Mesh/SM_BLDG_SFA_L1_A_Wall_05_N1.SM_BLDG_SFA_L1_A_Wall_05_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L1_A/Mesh/SM_BLDG_SFA_L1_A_Wall_06_N1.SM_BLDG_SFA_L1_A_Wall_06_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/SF/A/Kit_Bldg_SFA_L1_A/Mesh/SM_BLDG_SFA_L1_A_CornerEx_01_N1.SM_BLDG_SFA_L1_A_CornerEx_01_N1"
+    },
+    {
+     "level": "2",
+     "walls": [
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L2_A/Mesh/SM_BLDG_SFA_L2_A_Wall_01_N1.SM_BLDG_SFA_L2_A_Wall_01_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L2_A/Mesh/SM_BLDG_SFA_L2_A_Wall_02_N1.SM_BLDG_SFA_L2_A_Wall_02_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L2_A/Mesh/SM_BLDG_SFA_L2_A_Wall_03_N1.SM_BLDG_SFA_L2_A_Wall_03_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L2_A/Mesh/SM_BLDG_SFA_L2_A_Wall_04_N1.SM_BLDG_SFA_L2_A_Wall_04_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L2_A/Mesh/SM_BLDG_SFA_L2_A_Wall_05_N1.SM_BLDG_SFA_L2_A_Wall_05_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L2_A/Mesh/SM_BLDG_SFA_L2_A_Wall_06_N1.SM_BLDG_SFA_L2_A_Wall_06_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/SF/A/Kit_Bldg_SFA_L2_A/Mesh/SM_BLDG_SFA_L2_A_CornerEx_01_N1.SM_BLDG_SFA_L2_A_CornerEx_01_N1"
+    },
+    {
+     "level": "3",
+     "walls": [
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L3_A/Mesh/SM_BLDG_SFA_L3_A_Wall_01_N1.SM_BLDG_SFA_L3_A_Wall_01_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L3_A/Mesh/SM_BLDG_SFA_L3_A_Wall_02_N1.SM_BLDG_SFA_L3_A_Wall_02_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L3_A/Mesh/SM_BLDG_SFA_L3_A_Wall_03_N1.SM_BLDG_SFA_L3_A_Wall_03_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L3_A/Mesh/SM_BLDG_SFA_L3_A_Wall_04_N1.SM_BLDG_SFA_L3_A_Wall_04_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L3_A/Mesh/SM_BLDG_SFA_L3_A_Wall_05_N1.SM_BLDG_SFA_L3_A_Wall_05_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L3_A/Mesh/SM_BLDG_SFA_L3_A_Wall_06_N1.SM_BLDG_SFA_L3_A_Wall_06_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/SF/A/Kit_Bldg_SFA_L3_A/Mesh/SM_BLDG_SFA_L3_A_CornerEx_01_N1.SM_BLDG_SFA_L3_A_CornerEx_01_N1"
+    }
+   ],
+   "repeat": {
+    "level": "7",
+    "walls": [
+     "/Game/Building/SF/A/Kit_Bldg_SFA_L7_A/Mesh/SM_BLDG_SFA_L7_A_Wall_01_N1.SM_BLDG_SFA_L7_A_Wall_01_N1",
+     "/Game/Building/SF/A/Kit_Bldg_SFA_L7_A/Mesh/SM_BLDG_SFA_L7_A_Wall_02_N1.SM_BLDG_SFA_L7_A_Wall_02_N1",
+     "/Game/Building/SF/A/Kit_Bldg_SFA_L7_A/Mesh/SM_BLDG_SFA_L7_A_Wall_03_N1.SM_BLDG_SFA_L7_A_Wall_03_N1",
+     "/Game/Building/SF/A/Kit_Bldg_SFA_L7_A/Mesh/SM_BLDG_SFA_L7_A_Wall_04_N1.SM_BLDG_SFA_L7_A_Wall_04_N1",
+     "/Game/Building/SF/A/Kit_Bldg_SFA_L7_A/Mesh/SM_BLDG_SFA_L7_A_Wall_05_N1.SM_BLDG_SFA_L7_A_Wall_05_N1",
+     "/Game/Building/SF/A/Kit_Bldg_SFA_L7_A/Mesh/SM_BLDG_SFA_L7_A_Wall_06_N1.SM_BLDG_SFA_L7_A_Wall_06_N1"
+    ],
+    "entrances": [],
+    "corner": "/Game/Building/SF/A/Kit_Bldg_SFA_L7_A/Mesh/SM_BLDG_SFA_L7_A_CornerEx_01_N1.SM_BLDG_SFA_L7_A_CornerEx_01_N1"
+   },
+   "top": [
+    {
+     "level": "8",
+     "walls": [
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L8_A/Mesh/SM_BLDG_SFA_L8_A_Wall_01_N1.SM_BLDG_SFA_L8_A_Wall_01_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L8_A/Mesh/SM_BLDG_SFA_L8_A_Wall_02_N1.SM_BLDG_SFA_L8_A_Wall_02_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L8_A/Mesh/SM_BLDG_SFA_L8_A_Wall_03_N1.SM_BLDG_SFA_L8_A_Wall_03_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L8_A/Mesh/SM_BLDG_SFA_L8_A_Wall_04_N1.SM_BLDG_SFA_L8_A_Wall_04_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L8_A/Mesh/SM_BLDG_SFA_L8_A_Wall_05_N1.SM_BLDG_SFA_L8_A_Wall_05_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L8_A/Mesh/SM_BLDG_SFA_L8_A_Wall_06_N1.SM_BLDG_SFA_L8_A_Wall_06_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/SF/A/Kit_Bldg_SFA_L8_A/Mesh/SM_BLDG_SFA_L8_A_CornerEx_01_N1.SM_BLDG_SFA_L8_A_CornerEx_01_N1"
+    },
+    {
+     "level": "9",
+     "walls": [
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L9_A/Mesh/SM_BLDG_SFA_L9_A_Wall_01_N1.SM_BLDG_SFA_L9_A_Wall_01_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L9_A/Mesh/SM_BLDG_SFA_L9_A_Wall_02_N1.SM_BLDG_SFA_L9_A_Wall_02_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L9_A/Mesh/SM_BLDG_SFA_L9_A_Wall_04_N1.SM_BLDG_SFA_L9_A_Wall_04_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L9_A/Mesh/SM_BLDG_SFA_L9_A_Wall_05_N1.SM_BLDG_SFA_L9_A_Wall_05_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L9_A/Mesh/SM_BLDG_SFA_L9_A_Wall_06_N1.SM_BLDG_SFA_L9_A_Wall_06_N1",
+      "/Game/Building/SF/A/Kit_Bldg_SFA_L9_A/Mesh/SM_BLDG_SFA_L9_A_Wall_07_N1.SM_BLDG_SFA_L9_A_Wall_07_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/SF/A/Kit_Bldg_SFA_L9_A/Mesh/SM_BLDG_SFA_L9_A_CornerEx_01_N1.SM_BLDG_SFA_L9_A_CornerEx_01_N1"
+    }
+   ]
+  },
+  {
+   "name": "SFB",
+   "use": [
+    "hotel",
+    "office"
+   ],
+   "bottom": [
+    {
+     "level": "1",
+     "walls": [
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L1_A/Mesh/SM_BLDG_SFB_L1_A_Wall_01_N1.SM_BLDG_SFB_L1_A_Wall_01_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L1_A/Mesh/SM_BLDG_SFB_L1_A_Wall_02_N1.SM_BLDG_SFB_L1_A_Wall_02_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L1_A/Mesh/SM_BLDG_SFB_L1_A_Wall_03_N1.SM_BLDG_SFB_L1_A_Wall_03_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L1_A/Mesh/SM_BLDG_SFB_L1_A_Wall_04_N1.SM_BLDG_SFB_L1_A_Wall_04_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L1_A/Mesh/SM_BLDG_SFB_L1_A_Wall_05_N1.SM_BLDG_SFB_L1_A_Wall_05_N1"
+     ],
+     "entrances": [
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L1_A/Mesh/SM_BLDG_SFB_L1_A_Entrance_01_N1.SM_BLDG_SFB_L1_A_Entrance_01_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L1_A/Mesh/SM_BLDG_SFB_L1_A_Entrance_02_N1.SM_BLDG_SFB_L1_A_Entrance_02_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L1_A/Mesh/SM_BLDG_SFB_L1_A_Entrance_03_N1.SM_BLDG_SFB_L1_A_Entrance_03_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L1_A/Mesh/SM_BLDG_SFB_L1_A_Entrance_04_N1.SM_BLDG_SFB_L1_A_Entrance_04_N1"
+     ],
+     "corner": "/Game/Building/SF/B/Kit_Bldg_SFB_L1_A/Mesh/SM_BLDG_SFB_L1_A_CornerEx_01_N1.SM_BLDG_SFB_L1_A_CornerEx_01_N1"
+    },
+    {
+     "level": "2",
+     "walls": [
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L2_A/Mesh/SM_BLDG_SFB_L2_A_Wall_01_N1.SM_BLDG_SFB_L2_A_Wall_01_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L2_A/Mesh/SM_BLDG_SFB_L2_A_Wall_02_N1.SM_BLDG_SFB_L2_A_Wall_02_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L2_A/Mesh/SM_BLDG_SFB_L2_A_Wall_03_N1.SM_BLDG_SFB_L2_A_Wall_03_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L2_A/Mesh/SM_BLDG_SFB_L2_A_Wall_04_N1.SM_BLDG_SFB_L2_A_Wall_04_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L2_A/Mesh/SM_BLDG_SFB_L2_A_Wall_05_N1.SM_BLDG_SFB_L2_A_Wall_05_N1"
+     ],
+     "entrances": [
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L2_A/Mesh/SM_BLDG_SFB_L2_A_Entrance_01_N1.SM_BLDG_SFB_L2_A_Entrance_01_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L2_A/Mesh/SM_BLDG_SFB_L2_A_Entrance_02_N1.SM_BLDG_SFB_L2_A_Entrance_02_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L2_A/Mesh/SM_BLDG_SFB_L2_A_Entrance_03_N1.SM_BLDG_SFB_L2_A_Entrance_03_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L2_A/Mesh/SM_BLDG_SFB_L2_A_Entrance_04_N1.SM_BLDG_SFB_L2_A_Entrance_04_N1"
+     ],
+     "corner": "/Game/Building/SF/B/Kit_Bldg_SFB_L2_A/Mesh/SM_BLDG_SFB_L2_A_CornerEx_01_N1.SM_BLDG_SFB_L2_A_CornerEx_01_N1"
+    },
+    {
+     "level": "3",
+     "walls": [
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L3_A/Mesh/SM_BLDG_SFB_L3_A_Wall_01_N1.SM_BLDG_SFB_L3_A_Wall_01_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L3_A/Mesh/SM_BLDG_SFB_L3_A_Wall_02_N1.SM_BLDG_SFB_L3_A_Wall_02_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L3_A/Mesh/SM_BLDG_SFB_L3_A_Wall_03_N1.SM_BLDG_SFB_L3_A_Wall_03_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L3_A/Mesh/SM_BLDG_SFB_L3_A_Wall_04_N1.SM_BLDG_SFB_L3_A_Wall_04_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L3_A/Mesh/SM_BLDG_SFB_L3_A_Wall_05_N1.SM_BLDG_SFB_L3_A_Wall_05_N1"
+     ],
+     "entrances": [
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L3_A/Mesh/SM_BLDG_SFB_L3_A_Entrance_01_N1.SM_BLDG_SFB_L3_A_Entrance_01_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L3_A/Mesh/SM_BLDG_SFB_L3_A_Entrance_02_N1.SM_BLDG_SFB_L3_A_Entrance_02_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L3_A/Mesh/SM_BLDG_SFB_L3_A_Entrance_03_N1.SM_BLDG_SFB_L3_A_Entrance_03_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L3_A/Mesh/SM_BLDG_SFB_L3_A_Entrance_04_N1.SM_BLDG_SFB_L3_A_Entrance_04_N1"
+     ],
+     "corner": "/Game/Building/SF/B/Kit_Bldg_SFB_L3_A/Mesh/SM_BLDG_SFB_L3_A_CornerEx_01_N1.SM_BLDG_SFB_L3_A_CornerEx_01_N1"
+    },
+    {
+     "level": "301",
+     "walls": [
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L301_A/Mesh/SM_BLDG_SFB_L301_A_Wall_01_N1.SM_BLDG_SFB_L301_A_Wall_01_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L301_A/Mesh/SM_BLDG_SFB_L301_A_Wall_02_N1.SM_BLDG_SFB_L301_A_Wall_02_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L301_A/Mesh/SM_BLDG_SFB_L301_A_Wall_03_N1.SM_BLDG_SFB_L301_A_Wall_03_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L301_A/Mesh/SM_BLDG_SFB_L301_A_Wall_04_N1.SM_BLDG_SFB_L301_A_Wall_04_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L301_A/Mesh/SM_BLDG_SFB_L301_A_Wall_05_N1.SM_BLDG_SFB_L301_A_Wall_05_N1"
+     ],
+     "entrances": [
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L301_A/Mesh/SM_BLDG_SFB_L301_A_Entrance_01_N1.SM_BLDG_SFB_L301_A_Entrance_01_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L301_A/Mesh/SM_BLDG_SFB_L301_A_Entrance_02_N1.SM_BLDG_SFB_L301_A_Entrance_02_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L301_A/Mesh/SM_BLDG_SFB_L301_A_Entrance_03_N1.SM_BLDG_SFB_L301_A_Entrance_03_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L301_A/Mesh/SM_BLDG_SFB_L301_A_Entrance_04_N1.SM_BLDG_SFB_L301_A_Entrance_04_N1"
+     ],
+     "corner": "/Game/Building/SF/B/Kit_Bldg_SFB_L301_A/Mesh/SM_BLDG_SFB_L301_A_CornerEx_01_N1.SM_BLDG_SFB_L301_A_CornerEx_01_N1"
+    },
+    {
+     "level": "4",
+     "walls": [
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L4_A/Mesh/SM_BLDG_SFB_L4_A_Wall_01_N1.SM_BLDG_SFB_L4_A_Wall_01_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L4_A/Mesh/SM_BLDG_SFB_L4_A_Wall_02_N1.SM_BLDG_SFB_L4_A_Wall_02_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L4_A/Mesh/SM_BLDG_SFB_L4_A_Wall_03_N1.SM_BLDG_SFB_L4_A_Wall_03_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L4_A/Mesh/SM_BLDG_SFB_L4_A_Wall_04_N1.SM_BLDG_SFB_L4_A_Wall_04_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L4_A/Mesh/SM_BLDG_SFB_L4_A_Wall_05_N1.SM_BLDG_SFB_L4_A_Wall_05_N1"
+     ],
+     "entrances": [
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L4_A/Mesh/SM_BLDG_SFB_L4_A_Entrance_01_N1.SM_BLDG_SFB_L4_A_Entrance_01_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L4_A/Mesh/SM_BLDG_SFB_L4_A_Entrance_02_N1.SM_BLDG_SFB_L4_A_Entrance_02_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L4_A/Mesh/SM_BLDG_SFB_L4_A_Entrance_03_N1.SM_BLDG_SFB_L4_A_Entrance_03_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L4_A/Mesh/SM_BLDG_SFB_L4_A_Entrance_04_N1.SM_BLDG_SFB_L4_A_Entrance_04_N1"
+     ],
+     "corner": "/Game/Building/SF/B/Kit_Bldg_SFB_L4_A/Mesh/SM_BLDG_SFB_L4_A_CornerEx_01_N1.SM_BLDG_SFB_L4_A_CornerEx_01_N1"
+    }
+   ],
+   "repeat": {
+    "level": "7",
+    "walls": [
+     "/Game/Building/SF/B/Kit_Bldg_SFB_L7_A/Mesh/SM_BLDG_SFB_L7_A_Wall_01_N1.SM_BLDG_SFB_L7_A_Wall_01_N1"
+    ],
+    "entrances": [],
+    "corner": ""
+   },
+   "top": [
+    {
+     "level": "8",
+     "walls": [
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L8_A/Mesh/SM_BLDG_SFB_L8_A_Wall_01_N1.SM_BLDG_SFB_L8_A_Wall_01_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L8_A/Mesh/SM_BLDG_SFB_L8_A_Wall_02_N1.SM_BLDG_SFB_L8_A_Wall_02_N1"
+     ],
+     "entrances": [],
+     "corner": ""
+    },
+    {
+     "level": "9",
+     "walls": [
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L9_A/Mesh/SM_BLDG_SFB_L9_A_Wall_01_N1.SM_BLDG_SFB_L9_A_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": ""
+    },
+    {
+     "level": "10",
+     "walls": [
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L10_A/Mesh/SM_BLDG_SFB_L10_A_Wall_01_N1.SM_BLDG_SFB_L10_A_Wall_01_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L10_A/Mesh/SM_BLDG_SFB_L10_A_Wall_02_N1.SM_BLDG_SFB_L10_A_Wall_02_N1",
+      "/Game/Building/SF/B/Kit_Bldg_SFB_L10_A/Mesh/SM_BLDG_SFB_L10_A_Wall_03_N1.SM_BLDG_SFB_L10_A_Wall_03_N1"
+     ],
+     "entrances": [],
+     "corner": ""
+    }
+   ]
+  },
+  {
+   "name": "SFJ",
+   "use": [
+    "tower",
+    "condo"
+   ],
+   "bottom": [
+    {
+     "level": "1",
+     "walls": [
+      "/Game/Building/SF/J/Kit_Bldg_SFJ_L1_A/Mesh/SM_BLDG_SFJ_L1_A1_Wall_01_N1.SM_BLDG_SFJ_L1_A1_Wall_01_N1"
+     ],
+     "entrances": [
+      "/Game/Building/SF/J/Kit_Bldg_SFJ_L1_A/Mesh/SM_BLDG_SFJ_L1_A1_Entrance_01_N1.SM_BLDG_SFJ_L1_A1_Entrance_01_N1"
+     ],
+     "corner": "/Game/Building/SF/J/Kit_Bldg_SFJ_L1_A/Mesh/SM_BLDG_SFJ_L1_A1_CornerEx_01_N1.SM_BLDG_SFJ_L1_A1_CornerEx_01_N1"
+    },
+    {
+     "level": "2",
+     "walls": [
+      "/Game/Building/SF/J/Kit_Bldg_SFJ_L2_A/Mesh/SM_BLDG_SFJ_L2_A1_Wall_01_N1.SM_BLDG_SFJ_L2_A1_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/SF/J/Kit_Bldg_SFJ_L2_A/Mesh/SM_BLDG_SFJ_L2_A1_CornerEx_01_N1.SM_BLDG_SFJ_L2_A1_CornerEx_01_N1"
+    }
+   ],
+   "repeat": {
+    "level": "3",
+    "walls": [
+     "/Game/Building/SF/J/Kit_Bldg_SFJ_L3_A/Mesh/SM_BLDG_SFJ_L3_A1_Wall_01_N1.SM_BLDG_SFJ_L3_A1_Wall_01_N1"
+    ],
+    "entrances": [],
+    "corner": "/Game/Building/SF/J/Kit_Bldg_SFJ_L3_A/Mesh/SM_BLDG_SFJ_L3_A1_CornerEx_01_N1.SM_BLDG_SFJ_L3_A1_CornerEx_01_N1"
+   },
+   "top": [
+    {
+     "level": "4",
+     "walls": [
+      "/Game/Building/SF/J/Kit_Bldg_SFJ_L4_A/Mesh/SM_BLDG_SFJ_L4_A1_Wall_01_N1.SM_BLDG_SFJ_L4_A1_Wall_01_N1"
+     ],
+     "entrances": [],
+     "corner": "/Game/Building/SF/J/Kit_Bldg_SFJ_L4_A/Mesh/SM_BLDG_SFJ_L4_A1_CornerEx_01_N1.SM_BLDG_SFJ_L4_A1_CornerEx_01_N1"
+    }
+   ]
+  }
+ ]
+}

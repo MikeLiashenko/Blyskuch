@@ -1,0 +1,132 @@
+{
+ "male_skeleton": "/Game/Characters/NPC/Male_Adult_01/SK_Male_Adult_01_Skeleton",
+ "npcs": [
+  {
+   "name": "Male_Adult_01",
+   "gender": "male",
+   "mesh": "/Game/Characters/NPC/Male_Adult_01/SK_Male_Adult_01.SK_Male_Adult_01"
+  },
+  {
+   "name": "Female_Adult_01",
+   "gender": "female",
+   "mesh": "/Game/Characters/NPC/Female_Adult_01/SK_Female_Adult_01.SK_Female_Adult_01"
+  },
+  {
+   "name": "Construction_Male_01",
+   "gender": "male",
+   "mesh": "/Game/Characters/NPC/Construction_Male_01/SK_Construction_Male_01.SK_Construction_Male_01"
+  },
+  {
+   "name": "Female_Adult_04",
+   "gender": "female",
+   "mesh": "/Game/Characters/NPC/Female_Adult_04/SK_Female_Adult_04.SK_Female_Adult_04"
+  },
+  {
+   "name": "Female_Adult_07",
+   "gender": "female",
+   "mesh": "/Game/Characters/NPC/Female_Adult_07/SK_Female_Adult_07.SK_Female_Adult_07"
+  },
+  {
+   "name": "Female_Adult_10",
+   "gender": "female",
+   "mesh": "/Game/Characters/NPC/Female_Adult_10/SK_Female_Adult_10.SK_Female_Adult_10"
+  },
+  {
+   "name": "Female_Adult_13",
+   "gender": "female",
+   "mesh": "/Game/Characters/NPC/Female_Adult_13/SK_Female_Adult_13.SK_Female_Adult_13"
+  },
+  {
+   "name": "Male_Adult_03",
+   "gender": "male",
+   "mesh": "/Game/Characters/NPC/Male_Adult_03/SK_Male_Adult_03.SK_Male_Adult_03"
+  },
+  {
+   "name": "Male_Adult_06",
+   "gender": "male",
+   "mesh": "/Game/Characters/NPC/Male_Adult_06/SK_Male_Adult_06.SK_Male_Adult_06"
+  },
+  {
+   "name": "Male_Adult_10",
+   "gender": "male",
+   "mesh": "/Game/Characters/NPC/Male_Adult_10/SK_Male_Adult_10.SK_Male_Adult_10"
+  },
+  {
+   "name": "Male_Adult_14",
+   "gender": "male",
+   "mesh": "/Game/Characters/NPC/Male_Adult_14/SK_Male_Adult_14.SK_Male_Adult_14"
+  },
+  {
+   "name": "Medical_Female_01",
+   "gender": "female",
+   "mesh": "/Game/Characters/NPC/Medical_Female_01/SK_Medical_Female_01.SK_Medical_Female_01"
+  },
+  {
+   "name": "Police_Male_01",
+   "gender": "male",
+   "mesh": "/Game/Characters/NPC/Police_Male_01/SK_Police_Male_01.SK_Police_Male_01"
+  }
+ ],
+ "anims": {
+  "f_cell_phone_textmessage": {
+   "path": "/Game/Characters/Anims/female/A_f_cell_phone_textmessage.A_f_cell_phone_textmessage",
+   "speed": 0.0,
+   "gender": "female"
+  },
+  "f_idle_neutral_01": {
+   "path": "/Game/Characters/Anims/female/A_f_idle_neutral_01.A_f_idle_neutral_01",
+   "speed": 0.0,
+   "gender": "female"
+  },
+  "f_run_neutral_01": {
+   "path": "/Game/Characters/Anims/female/A_f_run_neutral_01.A_f_run_neutral_01",
+   "speed": 2.765,
+   "gender": "female"
+  },
+  "f_walk_neutral_01": {
+   "path": "/Game/Characters/Anims/female/A_f_walk_neutral_01.A_f_walk_neutral_01",
+   "speed": 1.214,
+   "gender": "female"
+  },
+  "m_cell_phone_textmessage": {
+   "path": "/Game/Characters/Anims/male/A_m_cell_phone_textmessage.A_m_cell_phone_textmessage",
+   "speed": 0.0,
+   "gender": "male"
+  },
+  "m_idle_breathe_01": {
+   "path": "/Game/Characters/Anims/male/A_m_idle_breathe_01.A_m_idle_breathe_01",
+   "speed": 0.0,
+   "gender": "male"
+  },
+  "m_idle_look_around_01": {
+   "path": "/Game/Characters/Anims/male/A_m_idle_look_around_01.A_m_idle_look_around_01",
+   "speed": 0.0,
+   "gender": "male"
+  },
+  "m_idle_neutral_01": {
+   "path": "/Game/Characters/Anims/male/A_m_idle_neutral_01.A_m_idle_neutral_01",
+   "speed": 0.0,
+   "gender": "male"
+  },
+  "m_run_neutral_01": {
+   "path": "/Game/Characters/Anims/male/A_m_run_neutral_01.A_m_run_neutral_01",
+   "speed": 2.88,
+   "gender": "male"
+  },
+  "m_sit_chair_idle_neutral_01": {
+   "path": "/Game/Characters/Anims/male/A_m_sit_chair_idle_neutral_01.A_m_sit_chair_idle_neutral_01",
+   "speed": 0.0,
+   "gender": "male"
+  },
+  "m_walk_fast_01": {
+   "path": "/Game/Characters/Anims/male/A_m_walk_fast_01.A_m_walk_fast_01",
+   "speed": 1.495,
+   "gender": "male"
+  },
+  "m_walk_neutral_01": {
+   "path": "/Game/Characters/Anims/male/A_m_walk_neutral_01.A_m_walk_neutral_01",
+   "speed": 1.012,
+   "gender": "male"
+  }
+ }
+}

@@ -1,0 +1,32 @@
+# Unreal build products and caches
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+.vs/
+.vscode/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+__pycache__/
+*.pyc
+
+# source art for the Tools pipeline (big, regenerated / kept locally)
+RawAssets/
+
+# Epic City Sample / Megascans content: not used by the game any more (every lot uses our own buildings) and not
+# redistributable in a public repository
+CitySample/
+Content/Building/
+Content/Environment/
+Content/Prop/
+Content/Material/
+Content/Megascans/
+Content/MSPresets/
+Content/Textures/
+Content/Developers/
+Content/Collections/

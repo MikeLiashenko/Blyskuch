@@ -1,0 +1,13 @@
+# stills for the menu cards and loading screens (Tools/intro/make_art.py)
+spawn -1 8
+clip art_hero 0.2 jack 0 14 330 -2.4 0.45 -0.35 0 0 0.45 0 0 0 180 fov=42 warm=240
+bolt 0.0 6000 900
+clip art_jackcar 0.2 jack 0 14 330 -5.5 -2.8 0.4 20 0 2 0 0 0 0 fov=50 warm=240
+bolt 0.0 7000 -2500
+clip art_town 0.2 jack 1 -2.65 -4.95 -3.6 1.2 0.1 0 0 0.45 0 0 0 180 fov=45 warm=300
+clip art_station 0.2 jack 1 6.53 -18.07 -7 3 1.6 30 0 3 0 0 0 0 fov=55 warm=300
+bolt 0.0 15000 -2000
+clip art_chase 0.2 drive 14 330 -8 -3 1.2 -8 -3 1.2 45 5 100 fov=50 warm=180
+bolt 0.0 3500 -900
+clip art_super 0.2 storm 34 34 240 240 12 12 4600 4600 fov=48 ts=12 warm=90
+bolt 0.0 30000 -1500
